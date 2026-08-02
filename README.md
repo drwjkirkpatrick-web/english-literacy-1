@@ -246,8 +246,77 @@ Output: `assets/offline_package/english-literacy-offline-v1.zip`
 |-----------|-------|----------|
 | `test_prompts.py` | 30 | Prompt structure, fenced blocks, CBE refs, test tables |
 | `test_improvements.py` | 26 | Error detector, state machine, tracker, prompt loader, integration |
+| `test_nanny.py` | 22 | Ollama client, literacy error DB, config, keep-alive, integration |
+| **Total** | **78** | **All green** |
 
-Run all: `python3 tests/test_prompts.py --validate --non-interactive && python3 tests/test_improvements.py`
+Run all: `python3 tests/test_prompts.py --validate --non-interactive && python3 tests/test_improvements.py && python3 tests/test_nanny.py`
+
+## Baby-LLM-Nanny Integration
+
+The **baby-llm-nanny** system provides automated prompt quality assurance:
+
+### Components
+
+| Module | Purpose |
+|--------|---------|
+| `nanny/ollama_client.py` | Ollama HTTP client with retry, timeout, keep-alive |
+| `nanny/prompt_evaluator.py` | Evaluate LLM responses against test cases (warmth, scaffold, cultural anchors) |
+| `nanny/literacy_error_db.py` | Detect 10 error patterns: shaming, too long, missing scaffold, generic praise, no local context, no error recovery, too abstract, no Swahili bridge, fatigue without activity, demands without modeling |
+| `nanny/prompt_reviewer.py` | Iterative review loop: generate→evaluate→correct→regenerate |
+| `nanny/config.py` | Unified JSON config for model, TTS, scaffolding thresholds |
+| `nanny/logger.py` | Structured logging with colors and rotation |
+
+### Usage
+
+```bash
+# Evaluate a single prompt module against live LLM
+python3 nanny/prompt_evaluator.py --module 1 --model qwen2.5:3b
+
+# Batch evaluate all 30 prompts
+python3 scripts/batch_eval.py --model qwen2.5:3b --output eval_report.json
+
+# Review and auto-correct a failing prompt
+python3 nanny/prompt_reviewer.py --module 1 --model qwen2.5:3b --max-iterations 3
+
+# Detect errors in a tutor response
+python3 nanny/literacy_error_db.py --detect "That's wrong!" --tier foundational --auto-fix
+
+# Start keep-alive daemon
+python3 scripts/keep_alive_daemon.py --model qwen2.5:3b --interval 120 --daemon
+
+# Check daemon status
+python3 scripts/keep_alive_daemon.py --status
+
+# Check Ollama health
+python3 nanny/ollama_client.py --check --model qwen2.5:3b
+```
+
+### Quality of Life Features
+
+- **Keep-Alive Daemon** — Prevents model unload between sessions (5-15s load time saved)
+- **Retry Logic** — 3 retries with exponential backoff on Ollama failures
+- **Unified Config** — `~/.config/english-literacy/config.json` controls all components
+- **Structured Logging** — Color-coded console output + optional file rotation
+- **Offline Mode** — All components work without Ollama (text-only, deterministic)
+
+## Architecture
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        INTERACTIVE TUTOR                           │
+│                     (scripts/tutor_cli.py)                        │
+├─────────────┬──────────────┬─────────────────┬────────────────────┤
+│   Prompt    │   Scaffold   │  Error Pattern  │   Baby-LLM-Nanny   │
+│   Loader    │  State Mach  │    Detector     │  Quality Assurance │
+├─────────────┼──────────────┼─────────────────┼────────────────────┤
+│    TTS      │   Progress   │   Phrase DB      │  Ollama Client     │
+│  Piper/     │  Tracker     │   (583 phrases)   │  (retry, keep-alive)│
+│  espeak     │  (CBE rubric)│   SQLite          │                    │
+├─────────────┴──────────────┴─────────────────┴────────────────────┤
+│                     nanny/ — Quality Assurance                        │
+│  prompt_evaluator  literacy_error_db  prompt_reviewer  config/logger  │
+└─────────────────────────────────────────────────────────────────────┘
+```
 
 ## Generating Prompts
 
