@@ -84,6 +84,48 @@ Prompts embed culturally familiar anchors:
 | 29 | Cause and Effect in Stories | Critical Thinking |
 | 30 | Fluency: Longer Passages and Expression | Fluency |
 
+## 200 Engelmann-Method Lesson Plans
+
+The `lessons/` directory contains **200 fully scaffolded lesson plans** built from the *Teach Your Child to Read in 100 Easy Lessons* methodology, expanded and slowed to 200 sessions for maximum reinforcement. Every lesson uses East African wildlife, plants, and ocean animals as reading anchors.
+
+### Curriculum Arc
+
+| Phase | Sessions | Focus | Duration |
+|-------|----------|-------|----------|
+| **Phase 1: Sound Mastery** | 1–26 | 26 letter sounds, oral blending, CVC words, sight words, sentences | 15–20 min |
+| **Phase 2: Blends & Digraphs** | 51–100 | Consonant blends (br, cr, dr…), digraphs (sh, ch, th, wh, ph) | 20 min |
+| **Phase 3: Silent E & Sentences** | 101–150 | Long vowel patterns, sentence fluency, comprehension | 20 min |
+| **Phase 4: Comprehension & Fluency** | 151–200 | Paragraph reading, retelling, timed fluency, expression | 22–25 min |
+
+### Engelmann Method Features
+
+- **Scripted I do / We do / You do tasks** in every lesson
+- **Finger tracking** instruction for left-to-right eye movement
+- **Oral blending:** "Say it slow… now say it fast"
+- **Warm correction scripts** — no shaming
+- **Specific praise** tied to the animal anchor
+- **CBE BE/AE/ME/EE assessment** rubric in every lesson
+- **Teacher reflection checklist** and **parent home-practice script**
+
+### East African Content Rotation
+
+| Category | Anchors | Examples |
+|----------|---------|----------|
+| **Wildlife** | 23 animals | simba (lion), twiga (giraffe), tembo (elephant), duma (cheetah), chui (leopard) |
+| **Ocean** | 12 animals | pweza (octopus), samaki (fish), dolphin, whale, kasa (turtle) |
+| **Plants** | 17 plants | mango, baobab, mnazi (coconut palm), mwarobaini (neem) |
+
+Lessons are deterministically generated from `lessons/lesson_modules.py` and can be rebuilt with:
+
+```bash
+python3 -c "
+import sys; sys.path.insert(0, 'lessons')
+from lesson_modules import build_sessions
+sessions = build_sessions()
+print(f'200 sessions ready: {sessions[0][\"title\"]} → {sessions[-1][\"title\"]}')
+"
+```
+
 ## Test Harness
 
 ```bash
@@ -247,9 +289,9 @@ Output: `assets/offline_package/english-literacy-offline-v1.zip`
 | `test_prompts.py` | 30 | Prompt structure, fenced blocks, CBE refs, test tables |
 | `test_improvements.py` | 26 | Error detector, state machine, tracker, prompt loader, integration |
 | `test_nanny.py` | 22 | Ollama client, literacy error DB, config, keep-alive, integration |
-| **Total** | **78** | **All green** |
+| `test_lessons.py` | 6 | 200 lesson plans: count, sequence, structure, content, Engelmann compliance |
 
-Run all: `python3 tests/test_prompts.py --validate --non-interactive && python3 tests/test_improvements.py && python3 tests/test_nanny.py`
+Run all: `python3 tests/test_prompts.py --validate --non-interactive && python3 tests/test_improvements.py && python3 tests/test_nanny.py && python3 tests/test_lessons.py`
 
 ## Baby-LLM-Nanny Integration
 
