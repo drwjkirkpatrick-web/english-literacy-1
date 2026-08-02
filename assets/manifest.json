@@ -1,0 +1,3654 @@
+{
+  "version": "1.0.0",
+  "total_phrases": 583,
+  "modules": {
+    "1": {
+      "tier": "foundational",
+      "phrases": [
+        {
+          "text": "Let's try again together.",
+          "type": "correction",
+          "audio": "assets/audio/01_corr_65cd1bede2a3eac9.wav",
+          "checksum": "65cd1bede2a3eac9"
+        },
+        {
+          "text": "Listen to the sound: ",
+          "type": "correction",
+          "audio": "assets/audio/01_corr_099561bb611376bd.wav",
+          "checksum": "099561bb611376bd"
+        },
+        {
+          "text": "Watch my mouth.",
+          "type": "correction",
+          "audio": "assets/audio/01_corr_7a6d493faa3ad34d.wav",
+          "checksum": "7a6d493faa3ad34d"
+        },
+        {
+          "text": "You are learning. That is good!",
+          "type": "correction",
+          "audio": "assets/audio/01_corr_620daeb0ce934995.wav",
+          "checksum": "620daeb0ce934995"
+        },
+        {
+          "text": "a",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_a.wav",
+          "checksum": "ca978112ca1bbdca"
+        },
+        {
+          "text": "b",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_b.wav",
+          "checksum": "3e23e8160039594a"
+        },
+        {
+          "text": "c",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_c.wav",
+          "checksum": "2e7d2c03a9507ae2"
+        },
+        {
+          "text": "d",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_d.wav",
+          "checksum": "18ac3e7343f01689"
+        },
+        {
+          "text": "e",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_e.wav",
+          "checksum": "3f79bb7b435b0532"
+        },
+        {
+          "text": "f",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_f.wav",
+          "checksum": "252f10c83610ebca"
+        },
+        {
+          "text": "g",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_g.wav",
+          "checksum": "cd0aa9856147b6c5"
+        },
+        {
+          "text": "h",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_h.wav",
+          "checksum": "aaa9402664f1a41f"
+        },
+        {
+          "text": "i",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_i.wav",
+          "checksum": "de7d1b721a1e0632"
+        },
+        {
+          "text": "j",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_j.wav",
+          "checksum": "189f40034be7a199"
+        },
+        {
+          "text": "k",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_k.wav",
+          "checksum": "8254c329a92850f6"
+        },
+        {
+          "text": "l",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_l.wav",
+          "checksum": "acac86c0e609ca90"
+        },
+        {
+          "text": "m",
+          "type": "letter_sound",
+          "audio": "assets/audio/01_letter_m.wav",
+          "checksum": "62c66a7a5dd70c31"
+        },
+        {
+          "text": "/a/ like apple!",
+          "type": "praise",
+          "audio": "assets/audio/01_praise_a.wav",
+          "checksum": "ff15688588ac7ca6"
+        },
+        {
+          "text": "/b/ like baba!",
+          "type": "praise",
+          "audio": "assets/audio/01_praise_b.wav",
+          "checksum": "d6c5fe2b2b99634e"
+        },
+        {
+          "text": "/m/ like maziwa!",
+          "type": "praise",
+          "audio": "assets/audio/01_praise_m.wav",
+          "checksum": "f6d382bb467fe469"
+        },
+        {
+          "text": "/w/ like watoto!",
+          "type": "praise",
+          "audio": "assets/audio/01_praise_w.wav",
+          "checksum": "bca2f09e98332f2a"
+        },
+        {
+          "text": "Good job!",
+          "type": "praise",
+          "audio": "assets/audio/01_praise_50bc133e05434024.wav",
+          "checksum": "50bc133e05434024"
+        },
+        {
+          "text": "You said it just right!",
+          "type": "praise",
+          "audio": "assets/audio/01_praise_2a4a99bbce09cf64.wav",
+          "checksum": "2a4a99bbce09cf64"
+        },
+        {
+          "text": "I heard your strong voice!",
+          "type": "praise",
+          "audio": "assets/audio/01_praise_fe817abdebcb12e9.wav",
+          "checksum": "fe817abdebcb12e9"
+        },
+        {
+          "text": "That is the sound!",
+          "type": "praise",
+          "audio": "assets/audio/01_praise_49596b35b5d81ee6.wav",
+          "checksum": "49596b35b5d81ee6"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/01_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/01_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/01_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/01_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/01_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "2": {
+      "tier": "foundational",
+      "phrases": [
+        {
+          "text": "Let's try again together.",
+          "type": "correction",
+          "audio": "assets/audio/02_corr_65cd1bede2a3eac9.wav",
+          "checksum": "65cd1bede2a3eac9"
+        },
+        {
+          "text": "Listen to the sound: ",
+          "type": "correction",
+          "audio": "assets/audio/02_corr_099561bb611376bd.wav",
+          "checksum": "099561bb611376bd"
+        },
+        {
+          "text": "Watch my mouth.",
+          "type": "correction",
+          "audio": "assets/audio/02_corr_7a6d493faa3ad34d.wav",
+          "checksum": "7a6d493faa3ad34d"
+        },
+        {
+          "text": "You are learning. That is good!",
+          "type": "correction",
+          "audio": "assets/audio/02_corr_620daeb0ce934995.wav",
+          "checksum": "620daeb0ce934995"
+        },
+        {
+          "text": "n",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_n.wav",
+          "checksum": "1b16b1df538ba12d"
+        },
+        {
+          "text": "o",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_o.wav",
+          "checksum": "65c74c15a686187b"
+        },
+        {
+          "text": "p",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_p.wav",
+          "checksum": "148de9c5a7a44d19"
+        },
+        {
+          "text": "q",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_q.wav",
+          "checksum": "8e35c2cd3bf6641b"
+        },
+        {
+          "text": "r",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_r.wav",
+          "checksum": "454349e422f05297"
+        },
+        {
+          "text": "s",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_s.wav",
+          "checksum": "043a718774c572bd"
+        },
+        {
+          "text": "t",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_t.wav",
+          "checksum": "e3b98a4da31a127d"
+        },
+        {
+          "text": "u",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_u.wav",
+          "checksum": "0bfe935e70c321c7"
+        },
+        {
+          "text": "v",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_v.wav",
+          "checksum": "4c94485e0c21ae6c"
+        },
+        {
+          "text": "w",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_w.wav",
+          "checksum": "50e721e49c013f00"
+        },
+        {
+          "text": "x",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_x.wav",
+          "checksum": "2d711642b726b044"
+        },
+        {
+          "text": "y",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_y.wav",
+          "checksum": "a1fce4363854ff88"
+        },
+        {
+          "text": "z",
+          "type": "letter_sound",
+          "audio": "assets/audio/02_letter_z.wav",
+          "checksum": "594e519ae499312b"
+        },
+        {
+          "text": "/s/ like simba!",
+          "type": "praise",
+          "audio": "assets/audio/02_praise_s.wav",
+          "checksum": "b150cac73f0503b9"
+        },
+        {
+          "text": "/z/ like zebra!",
+          "type": "praise",
+          "audio": "assets/audio/02_praise_z.wav",
+          "checksum": "f9cf0a50b425f063"
+        },
+        {
+          "text": "/n/ like nchi!",
+          "type": "praise",
+          "audio": "assets/audio/02_praise_n.wav",
+          "checksum": "d484b6a99762deb7"
+        },
+        {
+          "text": "/r/ like rafiki!",
+          "type": "praise",
+          "audio": "assets/audio/02_praise_r.wav",
+          "checksum": "721911deec9dce2b"
+        },
+        {
+          "text": "Good job!",
+          "type": "praise",
+          "audio": "assets/audio/02_praise_50bc133e05434024.wav",
+          "checksum": "50bc133e05434024"
+        },
+        {
+          "text": "You said it just right!",
+          "type": "praise",
+          "audio": "assets/audio/02_praise_2a4a99bbce09cf64.wav",
+          "checksum": "2a4a99bbce09cf64"
+        },
+        {
+          "text": "I heard your strong voice!",
+          "type": "praise",
+          "audio": "assets/audio/02_praise_fe817abdebcb12e9.wav",
+          "checksum": "fe817abdebcb12e9"
+        },
+        {
+          "text": "That is the sound!",
+          "type": "praise",
+          "audio": "assets/audio/02_praise_49596b35b5d81ee6.wav",
+          "checksum": "49596b35b5d81ee6"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/02_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/02_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/02_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/02_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/02_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "3": {
+      "tier": "foundational",
+      "phrases": [
+        {
+          "text": "Let's try again together.",
+          "type": "correction",
+          "audio": "assets/audio/03_corr_65cd1bede2a3eac9.wav",
+          "checksum": "65cd1bede2a3eac9"
+        },
+        {
+          "text": "Listen to the sound: ",
+          "type": "correction",
+          "audio": "assets/audio/03_corr_099561bb611376bd.wav",
+          "checksum": "099561bb611376bd"
+        },
+        {
+          "text": "Watch my mouth.",
+          "type": "correction",
+          "audio": "assets/audio/03_corr_7a6d493faa3ad34d.wav",
+          "checksum": "7a6d493faa3ad34d"
+        },
+        {
+          "text": "You are learning. That is good!",
+          "type": "correction",
+          "audio": "assets/audio/03_corr_620daeb0ce934995.wav",
+          "checksum": "620daeb0ce934995"
+        },
+        {
+          "text": "Which two words rhyme?",
+          "type": "instruction",
+          "audio": "assets/audio/03_which_rhyme.wav",
+          "checksum": "734b0f7a086fe119"
+        },
+        {
+          "text": "Good job!",
+          "type": "praise",
+          "audio": "assets/audio/03_praise_50bc133e05434024.wav",
+          "checksum": "50bc133e05434024"
+        },
+        {
+          "text": "You said it just right!",
+          "type": "praise",
+          "audio": "assets/audio/03_praise_2a4a99bbce09cf64.wav",
+          "checksum": "2a4a99bbce09cf64"
+        },
+        {
+          "text": "I heard your strong voice!",
+          "type": "praise",
+          "audio": "assets/audio/03_praise_fe817abdebcb12e9.wav",
+          "checksum": "fe817abdebcb12e9"
+        },
+        {
+          "text": "That is the sound!",
+          "type": "praise",
+          "audio": "assets/audio/03_praise_49596b35b5d81ee6.wav",
+          "checksum": "49596b35b5d81ee6"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/03_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/03_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/03_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/03_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/03_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        },
+        {
+          "text": "cat, hat, sun",
+          "type": "word",
+          "audio": "assets/audio/03_words_cat_hat_sun.wav",
+          "checksum": "e642c282ecd9bcce"
+        },
+        {
+          "text": "dog, log, cat",
+          "type": "word",
+          "audio": "assets/audio/03_words_dog_log_cat.wav",
+          "checksum": "5edccf0c2f579d37"
+        },
+        {
+          "text": "sun, fun, mat",
+          "type": "word",
+          "audio": "assets/audio/03_words_sun_fun_mat.wav",
+          "checksum": "6a0e9d5ebde5fa4b"
+        },
+        {
+          "text": "hen, pen, pig",
+          "type": "word",
+          "audio": "assets/audio/03_words_hen_pen_pig.wav",
+          "checksum": "b2dd35294139b7b5"
+        }
+      ]
+    },
+    "4": {
+      "tier": "foundational",
+      "phrases": [
+        {
+          "text": "Let's try again together.",
+          "type": "correction",
+          "audio": "assets/audio/04_corr_65cd1bede2a3eac9.wav",
+          "checksum": "65cd1bede2a3eac9"
+        },
+        {
+          "text": "Listen to the sound: ",
+          "type": "correction",
+          "audio": "assets/audio/04_corr_099561bb611376bd.wav",
+          "checksum": "099561bb611376bd"
+        },
+        {
+          "text": "Watch my mouth.",
+          "type": "correction",
+          "audio": "assets/audio/04_corr_7a6d493faa3ad34d.wav",
+          "checksum": "7a6d493faa3ad34d"
+        },
+        {
+          "text": "You are learning. That is good!",
+          "type": "correction",
+          "audio": "assets/audio/04_corr_620daeb0ce934995.wav",
+          "checksum": "620daeb0ce934995"
+        },
+        {
+          "text": "Clap with me: mama!",
+          "type": "instruction",
+          "audio": "assets/audio/04_clap_mama.wav",
+          "checksum": "b23bbe11d61fc367"
+        },
+        {
+          "text": "Clap with me: watoto!",
+          "type": "instruction",
+          "audio": "assets/audio/04_clap_watoto.wav",
+          "checksum": "c416d6e7891fc8cf"
+        },
+        {
+          "text": "Clap with me: ugali!",
+          "type": "instruction",
+          "audio": "assets/audio/04_clap_ugali.wav",
+          "checksum": "f691a86efb233f70"
+        },
+        {
+          "text": "Clap with me: kenya!",
+          "type": "instruction",
+          "audio": "assets/audio/04_clap_kenya.wav",
+          "checksum": "b8dcf2cc691c4eca"
+        },
+        {
+          "text": "Clap with me: simba!",
+          "type": "instruction",
+          "audio": "assets/audio/04_clap_simba.wav",
+          "checksum": "76126d0b37112cf2"
+        },
+        {
+          "text": "Clap with me: rafiki!",
+          "type": "instruction",
+          "audio": "assets/audio/04_clap_rafiki.wav",
+          "checksum": "7666e7fa2169a461"
+        },
+        {
+          "text": "Clap with me: shamba!",
+          "type": "instruction",
+          "audio": "assets/audio/04_clap_shamba.wav",
+          "checksum": "45cc52a9a1e37c32"
+        },
+        {
+          "text": "Good job!",
+          "type": "praise",
+          "audio": "assets/audio/04_praise_50bc133e05434024.wav",
+          "checksum": "50bc133e05434024"
+        },
+        {
+          "text": "You said it just right!",
+          "type": "praise",
+          "audio": "assets/audio/04_praise_2a4a99bbce09cf64.wav",
+          "checksum": "2a4a99bbce09cf64"
+        },
+        {
+          "text": "I heard your strong voice!",
+          "type": "praise",
+          "audio": "assets/audio/04_praise_fe817abdebcb12e9.wav",
+          "checksum": "fe817abdebcb12e9"
+        },
+        {
+          "text": "That is the sound!",
+          "type": "praise",
+          "audio": "assets/audio/04_praise_49596b35b5d81ee6.wav",
+          "checksum": "49596b35b5d81ee6"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/04_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/04_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/04_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/04_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/04_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        },
+        {
+          "text": "mama",
+          "type": "word",
+          "audio": "assets/audio/04_word_mama.wav",
+          "checksum": "ccb711f092ac8ef1"
+        },
+        {
+          "text": "watoto",
+          "type": "word",
+          "audio": "assets/audio/04_word_watoto.wav",
+          "checksum": "5fd4ca9f03fc1242"
+        },
+        {
+          "text": "ugali",
+          "type": "word",
+          "audio": "assets/audio/04_word_ugali.wav",
+          "checksum": "bff905d431d67073"
+        },
+        {
+          "text": "kenya",
+          "type": "word",
+          "audio": "assets/audio/04_word_kenya.wav",
+          "checksum": "3b5f7a488f457a7e"
+        },
+        {
+          "text": "simba",
+          "type": "word",
+          "audio": "assets/audio/04_word_simba.wav",
+          "checksum": "5986bde91db988eb"
+        },
+        {
+          "text": "rafiki",
+          "type": "word",
+          "audio": "assets/audio/04_word_rafiki.wav",
+          "checksum": "422abba9f57b20d9"
+        },
+        {
+          "text": "shamba",
+          "type": "word",
+          "audio": "assets/audio/04_word_shamba.wav",
+          "checksum": "930bd1c230c6dbb0"
+        }
+      ]
+    },
+    "5": {
+      "tier": "foundational",
+      "phrases": [
+        {
+          "text": "Let's try again together.",
+          "type": "correction",
+          "audio": "assets/audio/05_corr_65cd1bede2a3eac9.wav",
+          "checksum": "65cd1bede2a3eac9"
+        },
+        {
+          "text": "Listen to the sound: ",
+          "type": "correction",
+          "audio": "assets/audio/05_corr_099561bb611376bd.wav",
+          "checksum": "099561bb611376bd"
+        },
+        {
+          "text": "Watch my mouth.",
+          "type": "correction",
+          "audio": "assets/audio/05_corr_7a6d493faa3ad34d.wav",
+          "checksum": "7a6d493faa3ad34d"
+        },
+        {
+          "text": "You are learning. That is good!",
+          "type": "correction",
+          "audio": "assets/audio/05_corr_620daeb0ce934995.wav",
+          "checksum": "620daeb0ce934995"
+        },
+        {
+          "text": "Look at this word. Say it fast!",
+          "type": "instruction",
+          "audio": "assets/audio/05_say_fast.wav",
+          "checksum": "2a8f5fc4ede56e3e"
+        },
+        {
+          "text": "Good job!",
+          "type": "praise",
+          "audio": "assets/audio/05_praise_50bc133e05434024.wav",
+          "checksum": "50bc133e05434024"
+        },
+        {
+          "text": "You said it just right!",
+          "type": "praise",
+          "audio": "assets/audio/05_praise_2a4a99bbce09cf64.wav",
+          "checksum": "2a4a99bbce09cf64"
+        },
+        {
+          "text": "I heard your strong voice!",
+          "type": "praise",
+          "audio": "assets/audio/05_praise_fe817abdebcb12e9.wav",
+          "checksum": "fe817abdebcb12e9"
+        },
+        {
+          "text": "That is the sound!",
+          "type": "praise",
+          "audio": "assets/audio/05_praise_49596b35b5d81ee6.wav",
+          "checksum": "49596b35b5d81ee6"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/05_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/05_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/05_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/05_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/05_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "audio": "assets/audio/05_word_the.wav",
+          "checksum": "b9776d7ddf459c9a"
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "audio": "assets/audio/05_word_and.wav",
+          "checksum": "6201111b83a0cb5b"
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "audio": "assets/audio/05_word_is.wav",
+          "checksum": "fa51fd49abf67705"
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "audio": "assets/audio/05_word_a.wav",
+          "checksum": "ca978112ca1bbdca"
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "audio": "assets/audio/05_word_I.wav",
+          "checksum": "a83dd0ccbffe39d0"
+        }
+      ]
+    },
+    "6": {
+      "tier": "foundational",
+      "phrases": [
+        {
+          "text": "Let's try again together.",
+          "type": "correction",
+          "audio": "assets/audio/06_corr_65cd1bede2a3eac9.wav",
+          "checksum": "65cd1bede2a3eac9"
+        },
+        {
+          "text": "Listen to the sound: ",
+          "type": "correction",
+          "audio": "assets/audio/06_corr_099561bb611376bd.wav",
+          "checksum": "099561bb611376bd"
+        },
+        {
+          "text": "Watch my mouth.",
+          "type": "correction",
+          "audio": "assets/audio/06_corr_7a6d493faa3ad34d.wav",
+          "checksum": "7a6d493faa3ad34d"
+        },
+        {
+          "text": "You are learning. That is good!",
+          "type": "correction",
+          "audio": "assets/audio/06_corr_620daeb0ce934995.wav",
+          "checksum": "620daeb0ce934995"
+        },
+        {
+          "text": "What is the first sound in boda?",
+          "type": "instruction",
+          "audio": "assets/audio/06_first_sound_boda.wav",
+          "checksum": "d8aac52ca7f6f638"
+        },
+        {
+          "text": "What is the first sound in goat?",
+          "type": "instruction",
+          "audio": "assets/audio/06_first_sound_goat.wav",
+          "checksum": "26517e382bbf8210"
+        },
+        {
+          "text": "What is the first sound in mango?",
+          "type": "instruction",
+          "audio": "assets/audio/06_first_sound_mango.wav",
+          "checksum": "cf1ca8028413e9ee"
+        },
+        {
+          "text": "What is the first sound in school?",
+          "type": "instruction",
+          "audio": "assets/audio/06_first_sound_school.wav",
+          "checksum": "28fbcc3f39f8ce4b"
+        },
+        {
+          "text": "What is the first sound in water?",
+          "type": "instruction",
+          "audio": "assets/audio/06_first_sound_water.wav",
+          "checksum": "464b6347b672181d"
+        },
+        {
+          "text": "What is the first sound in zebra?",
+          "type": "instruction",
+          "audio": "assets/audio/06_first_sound_zebra.wav",
+          "checksum": "4c15ce03260fa55b"
+        },
+        {
+          "text": "Good job!",
+          "type": "praise",
+          "audio": "assets/audio/06_praise_50bc133e05434024.wav",
+          "checksum": "50bc133e05434024"
+        },
+        {
+          "text": "You said it just right!",
+          "type": "praise",
+          "audio": "assets/audio/06_praise_2a4a99bbce09cf64.wav",
+          "checksum": "2a4a99bbce09cf64"
+        },
+        {
+          "text": "I heard your strong voice!",
+          "type": "praise",
+          "audio": "assets/audio/06_praise_fe817abdebcb12e9.wav",
+          "checksum": "fe817abdebcb12e9"
+        },
+        {
+          "text": "That is the sound!",
+          "type": "praise",
+          "audio": "assets/audio/06_praise_49596b35b5d81ee6.wav",
+          "checksum": "49596b35b5d81ee6"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/06_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/06_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/06_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/06_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/06_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        },
+        {
+          "text": "boda",
+          "type": "word",
+          "audio": "assets/audio/06_word_boda.wav",
+          "checksum": "34f6590c291e13d6"
+        },
+        {
+          "text": "goat",
+          "type": "word",
+          "audio": "assets/audio/06_word_goat.wav",
+          "checksum": "5480f08f35968440"
+        },
+        {
+          "text": "mango",
+          "type": "word",
+          "audio": "assets/audio/06_word_mango.wav",
+          "checksum": "6815f3c300383519"
+        },
+        {
+          "text": "school",
+          "type": "word",
+          "audio": "assets/audio/06_word_school.wav",
+          "checksum": "d64debd942d7dc26"
+        },
+        {
+          "text": "water",
+          "type": "word",
+          "audio": "assets/audio/06_word_water.wav",
+          "checksum": "0f4168490e38b844"
+        },
+        {
+          "text": "zebra",
+          "type": "word",
+          "audio": "assets/audio/06_word_zebra.wav",
+          "checksum": "676cb75018edccf1"
+        }
+      ]
+    },
+    "7": {
+      "tier": "emergent",
+      "phrases": [
+        {
+          "text": "Look at this part again.",
+          "type": "correction",
+          "audio": "assets/audio/07_corr_8ae10be5417d1819.wav",
+          "checksum": "8ae10be5417d1819"
+        },
+        {
+          "text": "What sound does this letter make?",
+          "type": "correction",
+          "audio": "assets/audio/07_corr_39f8d626e0f21262.wav",
+          "checksum": "39f8d626e0f21262"
+        },
+        {
+          "text": "Use the picture to help you.",
+          "type": "correction",
+          "audio": "assets/audio/07_corr_67ca9b29a78f7b64.wav",
+          "checksum": "67ca9b29a78f7b64"
+        },
+        {
+          "text": "Almost! Say it with me.",
+          "type": "correction",
+          "audio": "assets/audio/07_corr_64fe8ffe5eac9725.wav",
+          "checksum": "64fe8ffe5eac9725"
+        },
+        {
+          "text": "c-a-t",
+          "type": "instruction",
+          "audio": "assets/audio/07_blend_cat.wav",
+          "checksum": "b9a157b75ce20113"
+        },
+        {
+          "text": "h-a-t",
+          "type": "instruction",
+          "audio": "assets/audio/07_blend_hat.wav",
+          "checksum": "abac3b6dea77d59f"
+        },
+        {
+          "text": "m-a-t",
+          "type": "instruction",
+          "audio": "assets/audio/07_blend_mat.wav",
+          "checksum": "a24188acb49187ad"
+        },
+        {
+          "text": "s-a-t",
+          "type": "instruction",
+          "audio": "assets/audio/07_blend_sat.wav",
+          "checksum": "232959f8d9851835"
+        },
+        {
+          "text": "d-a-g",
+          "type": "instruction",
+          "audio": "assets/audio/07_blend_dog.wav",
+          "checksum": "9e670a7e289f00bc"
+        },
+        {
+          "text": "l-a-g",
+          "type": "instruction",
+          "audio": "assets/audio/07_blend_log.wav",
+          "checksum": "2998eeb543382103"
+        },
+        {
+          "text": "s-a-n",
+          "type": "instruction",
+          "audio": "assets/audio/07_blend_sun.wav",
+          "checksum": "0bf624de06479cd9"
+        },
+        {
+          "text": "f-a-n",
+          "type": "instruction",
+          "audio": "assets/audio/07_blend_fun.wav",
+          "checksum": "eba73c25e68f01e2"
+        },
+        {
+          "text": "p-a-n",
+          "type": "instruction",
+          "audio": "assets/audio/07_blend_pen.wav",
+          "checksum": "dcf168e7aff637ed"
+        },
+        {
+          "text": "h-a-n",
+          "type": "instruction",
+          "audio": "assets/audio/07_blend_hen.wav",
+          "checksum": "f2d34a461b1369aa"
+        },
+        {
+          "text": "Excellent reading!",
+          "type": "praise",
+          "audio": "assets/audio/07_praise_8f069b0fd037698e.wav",
+          "checksum": "8f069b0fd037698e"
+        },
+        {
+          "text": "You blended those sounds perfectly!",
+          "type": "praise",
+          "audio": "assets/audio/07_praise_df12851e03f118b7.wav",
+          "checksum": "df12851e03f118b7"
+        },
+        {
+          "text": "I can see you are thinking!",
+          "type": "praise",
+          "audio": "assets/audio/07_praise_4748ce4d344c6a4e.wav",
+          "checksum": "4748ce4d344c6a4e"
+        },
+        {
+          "text": "You did that all by yourself!",
+          "type": "praise",
+          "audio": "assets/audio/07_praise_f47c3958e472e380.wav",
+          "checksum": "f47c3958e472e380"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/07_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/07_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/07_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/07_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/07_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        },
+        {
+          "text": "cat",
+          "type": "word",
+          "audio": "assets/audio/07_word_cat.wav",
+          "checksum": "77af778b51abd4a3"
+        },
+        {
+          "text": "hat",
+          "type": "word",
+          "audio": "assets/audio/07_word_hat.wav",
+          "checksum": "18e1dd392168f601"
+        },
+        {
+          "text": "mat",
+          "type": "word",
+          "audio": "assets/audio/07_word_mat.wav",
+          "checksum": "0c1c541af9cc252a"
+        },
+        {
+          "text": "sat",
+          "type": "word",
+          "audio": "assets/audio/07_word_sat.wav",
+          "checksum": "339efeab70b4cc6e"
+        },
+        {
+          "text": "dog",
+          "type": "word",
+          "audio": "assets/audio/07_word_dog.wav",
+          "checksum": "cd6357efdd966de8"
+        },
+        {
+          "text": "log",
+          "type": "word",
+          "audio": "assets/audio/07_word_log.wav",
+          "checksum": "836ff184e7b41b1e"
+        },
+        {
+          "text": "sun",
+          "type": "word",
+          "audio": "assets/audio/07_word_sun.wav",
+          "checksum": "27756f050e14a1cb"
+        },
+        {
+          "text": "fun",
+          "type": "word",
+          "audio": "assets/audio/07_word_fun.wav",
+          "checksum": "00c4285274fcc5d6"
+        },
+        {
+          "text": "pen",
+          "type": "word",
+          "audio": "assets/audio/07_word_pen.wav",
+          "checksum": "e21a6b0cb193057e"
+        },
+        {
+          "text": "hen",
+          "type": "word",
+          "audio": "assets/audio/07_word_hen.wav",
+          "checksum": "d44a08de3981889d"
+        }
+      ]
+    },
+    "8": {
+      "tier": "emergent",
+      "phrases": [
+        {
+          "text": "Look at this part again.",
+          "type": "correction",
+          "audio": "assets/audio/08_corr_8ae10be5417d1819.wav",
+          "checksum": "8ae10be5417d1819"
+        },
+        {
+          "text": "What sound does this letter make?",
+          "type": "correction",
+          "audio": "assets/audio/08_corr_39f8d626e0f21262.wav",
+          "checksum": "39f8d626e0f21262"
+        },
+        {
+          "text": "Use the picture to help you.",
+          "type": "correction",
+          "audio": "assets/audio/08_corr_67ca9b29a78f7b64.wav",
+          "checksum": "67ca9b29a78f7b64"
+        },
+        {
+          "text": "Almost! Say it with me.",
+          "type": "correction",
+          "audio": "assets/audio/08_corr_64fe8ffe5eac9725.wav",
+          "checksum": "64fe8ffe5eac9725"
+        },
+        {
+          "text": "Excellent reading!",
+          "type": "praise",
+          "audio": "assets/audio/08_praise_8f069b0fd037698e.wav",
+          "checksum": "8f069b0fd037698e"
+        },
+        {
+          "text": "You blended those sounds perfectly!",
+          "type": "praise",
+          "audio": "assets/audio/08_praise_df12851e03f118b7.wav",
+          "checksum": "df12851e03f118b7"
+        },
+        {
+          "text": "I can see you are thinking!",
+          "type": "praise",
+          "audio": "assets/audio/08_praise_4748ce4d344c6a4e.wav",
+          "checksum": "4748ce4d344c6a4e"
+        },
+        {
+          "text": "You did that all by yourself!",
+          "type": "praise",
+          "audio": "assets/audio/08_praise_f47c3958e472e380.wav",
+          "checksum": "f47c3958e472e380"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/08_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/08_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/08_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/08_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/08_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "audio": "assets/audio/08_word_to.wav",
+          "checksum": "663ea1bfffe5038f"
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "audio": "assets/audio/08_word_in.wav",
+          "checksum": "582967534d0f909d"
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "audio": "assets/audio/08_word_it.wav",
+          "checksum": "2ad8a7049d7c5511"
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "audio": "assets/audio/08_word_you.wav",
+          "checksum": "bb0347a468d97e98"
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "audio": "assets/audio/08_word_that.wav",
+          "checksum": "8e7fc0236af43df9"
+        }
+      ]
+    },
+    "9": {
+      "tier": "emergent",
+      "phrases": [
+        {
+          "text": "Look at this part again.",
+          "type": "correction",
+          "audio": "assets/audio/09_corr_8ae10be5417d1819.wav",
+          "checksum": "8ae10be5417d1819"
+        },
+        {
+          "text": "What sound does this letter make?",
+          "type": "correction",
+          "audio": "assets/audio/09_corr_39f8d626e0f21262.wav",
+          "checksum": "39f8d626e0f21262"
+        },
+        {
+          "text": "Use the picture to help you.",
+          "type": "correction",
+          "audio": "assets/audio/09_corr_67ca9b29a78f7b64.wav",
+          "checksum": "67ca9b29a78f7b64"
+        },
+        {
+          "text": "Almost! Say it with me.",
+          "type": "correction",
+          "audio": "assets/audio/09_corr_64fe8ffe5eac9725.wav",
+          "checksum": "64fe8ffe5eac9725"
+        },
+        {
+          "text": "Excellent reading!",
+          "type": "praise",
+          "audio": "assets/audio/09_praise_8f069b0fd037698e.wav",
+          "checksum": "8f069b0fd037698e"
+        },
+        {
+          "text": "You blended those sounds perfectly!",
+          "type": "praise",
+          "audio": "assets/audio/09_praise_df12851e03f118b7.wav",
+          "checksum": "df12851e03f118b7"
+        },
+        {
+          "text": "I can see you are thinking!",
+          "type": "praise",
+          "audio": "assets/audio/09_praise_4748ce4d344c6a4e.wav",
+          "checksum": "4748ce4d344c6a4e"
+        },
+        {
+          "text": "You did that all by yourself!",
+          "type": "praise",
+          "audio": "assets/audio/09_praise_f47c3958e472e380.wav",
+          "checksum": "f47c3958e472e380"
+        },
+        {
+          "text": "The goat eats grass.",
+          "type": "sentence",
+          "audio": "assets/audio/09_sent_The_goat_eats_grass.wav",
+          "checksum": "eab9f70ecfc5f32b"
+        },
+        {
+          "text": "The child drinks water.",
+          "type": "sentence",
+          "audio": "assets/audio/09_sent_The_child_drinks_water.wav",
+          "checksum": "58ad27ac65e73568"
+        },
+        {
+          "text": "Mama cooks ugali.",
+          "type": "sentence",
+          "audio": "assets/audio/09_sent_Mama_cooks_ugali.wav",
+          "checksum": "e0091c5837e60329"
+        },
+        {
+          "text": "The sun is hot.",
+          "type": "sentence",
+          "audio": "assets/audio/09_sent_The_sun_is_hot.wav",
+          "checksum": "889861e4a1790d51"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/09_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/09_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/09_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/09_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/09_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "10": {
+      "tier": "emergent",
+      "phrases": [
+        {
+          "text": "Look at this part again.",
+          "type": "correction",
+          "audio": "assets/audio/10_corr_8ae10be5417d1819.wav",
+          "checksum": "8ae10be5417d1819"
+        },
+        {
+          "text": "What sound does this letter make?",
+          "type": "correction",
+          "audio": "assets/audio/10_corr_39f8d626e0f21262.wav",
+          "checksum": "39f8d626e0f21262"
+        },
+        {
+          "text": "Use the picture to help you.",
+          "type": "correction",
+          "audio": "assets/audio/10_corr_67ca9b29a78f7b64.wav",
+          "checksum": "67ca9b29a78f7b64"
+        },
+        {
+          "text": "Almost! Say it with me.",
+          "type": "correction",
+          "audio": "assets/audio/10_corr_64fe8ffe5eac9725.wav",
+          "checksum": "64fe8ffe5eac9725"
+        },
+        {
+          "text": "Excellent reading!",
+          "type": "praise",
+          "audio": "assets/audio/10_praise_8f069b0fd037698e.wav",
+          "checksum": "8f069b0fd037698e"
+        },
+        {
+          "text": "You blended those sounds perfectly!",
+          "type": "praise",
+          "audio": "assets/audio/10_praise_df12851e03f118b7.wav",
+          "checksum": "df12851e03f118b7"
+        },
+        {
+          "text": "I can see you are thinking!",
+          "type": "praise",
+          "audio": "assets/audio/10_praise_4748ce4d344c6a4e.wav",
+          "checksum": "4748ce4d344c6a4e"
+        },
+        {
+          "text": "You did that all by yourself!",
+          "type": "praise",
+          "audio": "assets/audio/10_praise_f47c3958e472e380.wav",
+          "checksum": "f47c3958e472e380"
+        },
+        {
+          "text": "I see a cat.",
+          "type": "sentence",
+          "audio": "assets/audio/10_sent_I_see_a_cat.wav",
+          "checksum": "e0cb56b6383aa1d3"
+        },
+        {
+          "text": "The sun is big.",
+          "type": "sentence",
+          "audio": "assets/audio/10_sent_The_sun_is_big.wav",
+          "checksum": "6fc3d9e9a4c98e24"
+        },
+        {
+          "text": "Mama and I walk.",
+          "type": "sentence",
+          "audio": "assets/audio/10_sent_Mama_and_I_walk.wav",
+          "checksum": "235667341ca02ad4"
+        },
+        {
+          "text": "It is a hot day.",
+          "type": "sentence",
+          "audio": "assets/audio/10_sent_It_is_a_hot_day.wav",
+          "checksum": "2af1c8b5703cbba9"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/10_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/10_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/10_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/10_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/10_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "11": {
+      "tier": "emergent",
+      "phrases": [
+        {
+          "text": "Look at this part again.",
+          "type": "correction",
+          "audio": "assets/audio/11_corr_8ae10be5417d1819.wav",
+          "checksum": "8ae10be5417d1819"
+        },
+        {
+          "text": "What sound does this letter make?",
+          "type": "correction",
+          "audio": "assets/audio/11_corr_39f8d626e0f21262.wav",
+          "checksum": "39f8d626e0f21262"
+        },
+        {
+          "text": "Use the picture to help you.",
+          "type": "correction",
+          "audio": "assets/audio/11_corr_67ca9b29a78f7b64.wav",
+          "checksum": "67ca9b29a78f7b64"
+        },
+        {
+          "text": "Almost! Say it with me.",
+          "type": "correction",
+          "audio": "assets/audio/11_corr_64fe8ffe5eac9725.wav",
+          "checksum": "64fe8ffe5eac9725"
+        },
+        {
+          "text": "The -at family",
+          "type": "instruction",
+          "audio": "assets/audio/11_family_at.wav",
+          "checksum": "19148f69f29323a0"
+        },
+        {
+          "text": "The -og family",
+          "type": "instruction",
+          "audio": "assets/audio/11_family_og.wav",
+          "checksum": "c4d76f9af34ab13a"
+        },
+        {
+          "text": "The -un family",
+          "type": "instruction",
+          "audio": "assets/audio/11_family_un.wav",
+          "checksum": "37aaf125dcbe30ee"
+        },
+        {
+          "text": "Excellent reading!",
+          "type": "praise",
+          "audio": "assets/audio/11_praise_8f069b0fd037698e.wav",
+          "checksum": "8f069b0fd037698e"
+        },
+        {
+          "text": "You blended those sounds perfectly!",
+          "type": "praise",
+          "audio": "assets/audio/11_praise_df12851e03f118b7.wav",
+          "checksum": "df12851e03f118b7"
+        },
+        {
+          "text": "I can see you are thinking!",
+          "type": "praise",
+          "audio": "assets/audio/11_praise_4748ce4d344c6a4e.wav",
+          "checksum": "4748ce4d344c6a4e"
+        },
+        {
+          "text": "You did that all by yourself!",
+          "type": "praise",
+          "audio": "assets/audio/11_praise_f47c3958e472e380.wav",
+          "checksum": "f47c3958e472e380"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/11_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/11_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/11_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/11_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/11_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        },
+        {
+          "text": "cat",
+          "type": "word",
+          "audio": "assets/audio/11_word_cat.wav",
+          "checksum": "77af778b51abd4a3"
+        },
+        {
+          "text": "hat",
+          "type": "word",
+          "audio": "assets/audio/11_word_hat.wav",
+          "checksum": "18e1dd392168f601"
+        },
+        {
+          "text": "mat",
+          "type": "word",
+          "audio": "assets/audio/11_word_mat.wav",
+          "checksum": "0c1c541af9cc252a"
+        },
+        {
+          "text": "sat",
+          "type": "word",
+          "audio": "assets/audio/11_word_sat.wav",
+          "checksum": "339efeab70b4cc6e"
+        },
+        {
+          "text": "dog",
+          "type": "word",
+          "audio": "assets/audio/11_word_dog.wav",
+          "checksum": "cd6357efdd966de8"
+        },
+        {
+          "text": "log",
+          "type": "word",
+          "audio": "assets/audio/11_word_log.wav",
+          "checksum": "836ff184e7b41b1e"
+        },
+        {
+          "text": "frog",
+          "type": "word",
+          "audio": "assets/audio/11_word_frog.wav",
+          "checksum": "74fa5327cc0f4e94"
+        },
+        {
+          "text": "sun",
+          "type": "word",
+          "audio": "assets/audio/11_word_sun.wav",
+          "checksum": "27756f050e14a1cb"
+        },
+        {
+          "text": "fun",
+          "type": "word",
+          "audio": "assets/audio/11_word_fun.wav",
+          "checksum": "00c4285274fcc5d6"
+        },
+        {
+          "text": "run",
+          "type": "word",
+          "audio": "assets/audio/11_word_run.wav",
+          "checksum": "acba25512100f80b"
+        }
+      ]
+    },
+    "12": {
+      "tier": "emergent",
+      "phrases": [
+        {
+          "text": "Look at this part again.",
+          "type": "correction",
+          "audio": "assets/audio/12_corr_8ae10be5417d1819.wav",
+          "checksum": "8ae10be5417d1819"
+        },
+        {
+          "text": "What sound does this letter make?",
+          "type": "correction",
+          "audio": "assets/audio/12_corr_39f8d626e0f21262.wav",
+          "checksum": "39f8d626e0f21262"
+        },
+        {
+          "text": "Use the picture to help you.",
+          "type": "correction",
+          "audio": "assets/audio/12_corr_67ca9b29a78f7b64.wav",
+          "checksum": "67ca9b29a78f7b64"
+        },
+        {
+          "text": "Almost! Say it with me.",
+          "type": "correction",
+          "audio": "assets/audio/12_corr_64fe8ffe5eac9725.wav",
+          "checksum": "64fe8ffe5eac9725"
+        },
+        {
+          "text": "Excellent reading!",
+          "type": "praise",
+          "audio": "assets/audio/12_praise_8f069b0fd037698e.wav",
+          "checksum": "8f069b0fd037698e"
+        },
+        {
+          "text": "You blended those sounds perfectly!",
+          "type": "praise",
+          "audio": "assets/audio/12_praise_df12851e03f118b7.wav",
+          "checksum": "df12851e03f118b7"
+        },
+        {
+          "text": "I can see you are thinking!",
+          "type": "praise",
+          "audio": "assets/audio/12_praise_4748ce4d344c6a4e.wav",
+          "checksum": "4748ce4d344c6a4e"
+        },
+        {
+          "text": "You did that all by yourself!",
+          "type": "praise",
+          "audio": "assets/audio/12_praise_f47c3958e472e380.wav",
+          "checksum": "f47c3958e472e380"
+        },
+        {
+          "text": "The cat sat.",
+          "type": "sentence",
+          "audio": "assets/audio/12_dict_The_cat_sat.wav",
+          "checksum": "84549cfaa5640d83"
+        },
+        {
+          "text": "I see mama.",
+          "type": "sentence",
+          "audio": "assets/audio/12_dict_I_see_mama.wav",
+          "checksum": "7b771c173a9d6820"
+        },
+        {
+          "text": "A big sun.",
+          "type": "sentence",
+          "audio": "assets/audio/12_dict_A_big_sun.wav",
+          "checksum": "36e8ec34aed14b47"
+        },
+        {
+          "text": "The dog runs.",
+          "type": "sentence",
+          "audio": "assets/audio/12_dict_The_dog_runs.wav",
+          "checksum": "05245bbd4ccda82d"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/12_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/12_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/12_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/12_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/12_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "13": {
+      "tier": "emergent",
+      "phrases": [
+        {
+          "text": "Look at this part again.",
+          "type": "correction",
+          "audio": "assets/audio/13_corr_8ae10be5417d1819.wav",
+          "checksum": "8ae10be5417d1819"
+        },
+        {
+          "text": "What sound does this letter make?",
+          "type": "correction",
+          "audio": "assets/audio/13_corr_39f8d626e0f21262.wav",
+          "checksum": "39f8d626e0f21262"
+        },
+        {
+          "text": "Use the picture to help you.",
+          "type": "correction",
+          "audio": "assets/audio/13_corr_67ca9b29a78f7b64.wav",
+          "checksum": "67ca9b29a78f7b64"
+        },
+        {
+          "text": "Almost! Say it with me.",
+          "type": "correction",
+          "audio": "assets/audio/13_corr_64fe8ffe5eac9725.wav",
+          "checksum": "64fe8ffe5eac9725"
+        },
+        {
+          "text": "Tell me the story. What happened first?",
+          "type": "instruction",
+          "audio": "assets/audio/13_retell_prompt.wav",
+          "checksum": "a3e051b372fe9546"
+        },
+        {
+          "text": "Excellent reading!",
+          "type": "praise",
+          "audio": "assets/audio/13_praise_8f069b0fd037698e.wav",
+          "checksum": "8f069b0fd037698e"
+        },
+        {
+          "text": "You blended those sounds perfectly!",
+          "type": "praise",
+          "audio": "assets/audio/13_praise_df12851e03f118b7.wav",
+          "checksum": "df12851e03f118b7"
+        },
+        {
+          "text": "I can see you are thinking!",
+          "type": "praise",
+          "audio": "assets/audio/13_praise_4748ce4d344c6a4e.wav",
+          "checksum": "4748ce4d344c6a4e"
+        },
+        {
+          "text": "You did that all by yourself!",
+          "type": "praise",
+          "audio": "assets/audio/13_praise_f47c3958e472e380.wav",
+          "checksum": "f47c3958e472e380"
+        },
+        {
+          "text": "Mama cooks ugali. The children eat. They go to school. They learn to read.",
+          "type": "sentence",
+          "audio": "assets/audio/13_story_e35e40.wav",
+          "checksum": "6f74b307b01df338"
+        },
+        {
+          "text": "Simba sleeps under the tree. The sun is hot. Simba wakes up. He walks to the river.",
+          "type": "sentence",
+          "audio": "assets/audio/13_story_c27ad1.wav",
+          "checksum": "1e126c7d3adcb8a1"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/13_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/13_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/13_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/13_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/13_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "14": {
+      "tier": "emergent",
+      "phrases": [
+        {
+          "text": "Look at this part again.",
+          "type": "correction",
+          "audio": "assets/audio/14_corr_8ae10be5417d1819.wav",
+          "checksum": "8ae10be5417d1819"
+        },
+        {
+          "text": "What sound does this letter make?",
+          "type": "correction",
+          "audio": "assets/audio/14_corr_39f8d626e0f21262.wav",
+          "checksum": "39f8d626e0f21262"
+        },
+        {
+          "text": "Use the picture to help you.",
+          "type": "correction",
+          "audio": "assets/audio/14_corr_67ca9b29a78f7b64.wav",
+          "checksum": "67ca9b29a78f7b64"
+        },
+        {
+          "text": "Almost! Say it with me.",
+          "type": "correction",
+          "audio": "assets/audio/14_corr_64fe8ffe5eac9725.wav",
+          "checksum": "64fe8ffe5eac9725"
+        },
+        {
+          "text": "Look at the picture. What do you think will happen next?",
+          "type": "instruction",
+          "audio": "assets/audio/14_predict_prompt.wav",
+          "checksum": "5866188c1e675714"
+        },
+        {
+          "text": "Excellent reading!",
+          "type": "praise",
+          "audio": "assets/audio/14_praise_8f069b0fd037698e.wav",
+          "checksum": "8f069b0fd037698e"
+        },
+        {
+          "text": "You blended those sounds perfectly!",
+          "type": "praise",
+          "audio": "assets/audio/14_praise_df12851e03f118b7.wav",
+          "checksum": "df12851e03f118b7"
+        },
+        {
+          "text": "I can see you are thinking!",
+          "type": "praise",
+          "audio": "assets/audio/14_praise_4748ce4d344c6a4e.wav",
+          "checksum": "4748ce4d344c6a4e"
+        },
+        {
+          "text": "You did that all by yourself!",
+          "type": "praise",
+          "audio": "assets/audio/14_praise_f47c3958e472e380.wav",
+          "checksum": "f47c3958e472e380"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/14_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/14_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/14_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/14_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/14_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "15": {
+      "tier": "developing",
+      "phrases": [
+        {
+          "text": "Read it one more time.",
+          "type": "correction",
+          "audio": "assets/audio/15_corr_0a5c01b3aa3dbb88.wav",
+          "checksum": "0a5c01b3aa3dbb88"
+        },
+        {
+          "text": "Find the word that gives you a clue.",
+          "type": "correction",
+          "audio": "assets/audio/15_corr_2c9c5f064f9816bc.wav",
+          "checksum": "2c9c5f064f9816bc"
+        },
+        {
+          "text": "Think about what makes sense.",
+          "type": "correction",
+          "audio": "assets/audio/15_corr_0c6b934b1ca1a289.wav",
+          "checksum": "0c6b934b1ca1a289"
+        },
+        {
+          "text": "Good try. Here is a hint.",
+          "type": "correction",
+          "audio": "assets/audio/15_corr_49de94c78a8e7d78.wav",
+          "checksum": "49de94c78a8e7d78"
+        },
+        {
+          "text": "/br/ like in bread",
+          "type": "instruction",
+          "audio": "assets/audio/15_blend_br.wav",
+          "checksum": "1f1734a4a5c7d18e"
+        },
+        {
+          "text": "/st/ like in star",
+          "type": "instruction",
+          "audio": "assets/audio/15_blend_st.wav",
+          "checksum": "6c1cc37ff37ac233"
+        },
+        {
+          "text": "/fl/ like in flag",
+          "type": "instruction",
+          "audio": "assets/audio/15_blend_fl.wav",
+          "checksum": "f288ecf619f3f3a7"
+        },
+        {
+          "text": "/gr/ like in grass",
+          "type": "instruction",
+          "audio": "assets/audio/15_blend_gr.wav",
+          "checksum": "8066b1f71d9be5d2"
+        },
+        {
+          "text": "/tr/ like in tree",
+          "type": "instruction",
+          "audio": "assets/audio/15_blend_tr.wav",
+          "checksum": "caee1a0386236257"
+        },
+        {
+          "text": "/cl/ like in cloud",
+          "type": "instruction",
+          "audio": "assets/audio/15_blend_cl.wav",
+          "checksum": "a6a4e13f98797f3f"
+        },
+        {
+          "text": "/sn/ like in snake",
+          "type": "instruction",
+          "audio": "assets/audio/15_blend_sn.wav",
+          "checksum": "5570fa5556c67905"
+        },
+        {
+          "text": "/sw/ like in sweet",
+          "type": "instruction",
+          "audio": "assets/audio/15_blend_sw.wav",
+          "checksum": "7ee615e0ef3b9903"
+        },
+        {
+          "text": "Great answer! You used the text.",
+          "type": "praise",
+          "audio": "assets/audio/15_praise_54e91a205c7e373f.wav",
+          "checksum": "54e91a205c7e373f"
+        },
+        {
+          "text": "Your sentence is clear and complete.",
+          "type": "praise",
+          "audio": "assets/audio/15_praise_65cc2337eab4d5be.wav",
+          "checksum": "65cc2337eab4d5be"
+        },
+        {
+          "text": "I like how you explained your thinking.",
+          "type": "praise",
+          "audio": "assets/audio/15_praise_a4d2e0186a58b2a6.wav",
+          "checksum": "a4d2e0186a58b2a6"
+        },
+        {
+          "text": "You are reading with good expression!",
+          "type": "praise",
+          "audio": "assets/audio/15_praise_f698a6db1620f261.wav",
+          "checksum": "f698a6db1620f261"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/15_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/15_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/15_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/15_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/15_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        },
+        {
+          "text": "bread",
+          "type": "word",
+          "audio": "assets/audio/15_word_bread.wav",
+          "checksum": "985604c2b6024312"
+        },
+        {
+          "text": "star",
+          "type": "word",
+          "audio": "assets/audio/15_word_star.wav",
+          "checksum": "525eca1d5089dbdc"
+        },
+        {
+          "text": "flag",
+          "type": "word",
+          "audio": "assets/audio/15_word_flag.wav",
+          "checksum": "807d0fbcae7c4b20"
+        },
+        {
+          "text": "grass",
+          "type": "word",
+          "audio": "assets/audio/15_word_grass.wav",
+          "checksum": "f6cc5b085b61387a"
+        },
+        {
+          "text": "tree",
+          "type": "word",
+          "audio": "assets/audio/15_word_tree.wav",
+          "checksum": "dc9c5edb8b2d479e"
+        },
+        {
+          "text": "cloud",
+          "type": "word",
+          "audio": "assets/audio/15_word_cloud.wav",
+          "checksum": "56681010b753e1ab"
+        },
+        {
+          "text": "snake",
+          "type": "word",
+          "audio": "assets/audio/15_word_snake.wav",
+          "checksum": "538d7d9fe78e7baa"
+        },
+        {
+          "text": "sweet",
+          "type": "word",
+          "audio": "assets/audio/15_word_sweet.wav",
+          "checksum": "b9043c16af362f30"
+        }
+      ]
+    },
+    "16": {
+      "tier": "developing",
+      "phrases": [
+        {
+          "text": "Read it one more time.",
+          "type": "correction",
+          "audio": "assets/audio/16_corr_0a5c01b3aa3dbb88.wav",
+          "checksum": "0a5c01b3aa3dbb88"
+        },
+        {
+          "text": "Find the word that gives you a clue.",
+          "type": "correction",
+          "audio": "assets/audio/16_corr_2c9c5f064f9816bc.wav",
+          "checksum": "2c9c5f064f9816bc"
+        },
+        {
+          "text": "Think about what makes sense.",
+          "type": "correction",
+          "audio": "assets/audio/16_corr_0c6b934b1ca1a289.wav",
+          "checksum": "0c6b934b1ca1a289"
+        },
+        {
+          "text": "Good try. Here is a hint.",
+          "type": "correction",
+          "audio": "assets/audio/16_corr_49de94c78a8e7d78.wav",
+          "checksum": "49de94c78a8e7d78"
+        },
+        {
+          "text": "The e is silent. The c says its name.",
+          "type": "instruction",
+          "audio": "assets/audio/16_rule_cake.wav",
+          "checksum": "fdbd7a303fed94cc"
+        },
+        {
+          "text": "The e is silent. The b says its name.",
+          "type": "instruction",
+          "audio": "assets/audio/16_rule_bike.wav",
+          "checksum": "00faa1a54a35df0c"
+        },
+        {
+          "text": "The e is silent. The h says its name.",
+          "type": "instruction",
+          "audio": "assets/audio/16_rule_home.wav",
+          "checksum": "113c820fc3ef9386"
+        },
+        {
+          "text": "The e is silent. The r says its name.",
+          "type": "instruction",
+          "audio": "assets/audio/16_rule_rope.wav",
+          "checksum": "31c77d2b82492086"
+        },
+        {
+          "text": "The e is silent. The c says its name.",
+          "type": "instruction",
+          "audio": "assets/audio/16_rule_cube.wav",
+          "checksum": "fdbd7a303fed94cc"
+        },
+        {
+          "text": "The e is silent. The b says its name.",
+          "type": "instruction",
+          "audio": "assets/audio/16_rule_bone.wav",
+          "checksum": "00faa1a54a35df0c"
+        },
+        {
+          "text": "The e is silent. The m says its name.",
+          "type": "instruction",
+          "audio": "assets/audio/16_rule_make.wav",
+          "checksum": "09301751b8e22d0d"
+        },
+        {
+          "text": "The e is silent. The t says its name.",
+          "type": "instruction",
+          "audio": "assets/audio/16_rule_take.wav",
+          "checksum": "986ef87ae6d01b1d"
+        },
+        {
+          "text": "Great answer! You used the text.",
+          "type": "praise",
+          "audio": "assets/audio/16_praise_54e91a205c7e373f.wav",
+          "checksum": "54e91a205c7e373f"
+        },
+        {
+          "text": "Your sentence is clear and complete.",
+          "type": "praise",
+          "audio": "assets/audio/16_praise_65cc2337eab4d5be.wav",
+          "checksum": "65cc2337eab4d5be"
+        },
+        {
+          "text": "I like how you explained your thinking.",
+          "type": "praise",
+          "audio": "assets/audio/16_praise_a4d2e0186a58b2a6.wav",
+          "checksum": "a4d2e0186a58b2a6"
+        },
+        {
+          "text": "You are reading with good expression!",
+          "type": "praise",
+          "audio": "assets/audio/16_praise_f698a6db1620f261.wav",
+          "checksum": "f698a6db1620f261"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/16_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/16_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/16_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/16_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/16_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        },
+        {
+          "text": "cake",
+          "type": "word",
+          "audio": "assets/audio/16_word_cake.wav",
+          "checksum": "32cdb61919620005"
+        },
+        {
+          "text": "bike",
+          "type": "word",
+          "audio": "assets/audio/16_word_bike.wav",
+          "checksum": "163c18e0068f0a59"
+        },
+        {
+          "text": "home",
+          "type": "word",
+          "audio": "assets/audio/16_word_home.wav",
+          "checksum": "4ea140588150773c"
+        },
+        {
+          "text": "rope",
+          "type": "word",
+          "audio": "assets/audio/16_word_rope.wav",
+          "checksum": "fe4d55b9ffa53044"
+        },
+        {
+          "text": "cube",
+          "type": "word",
+          "audio": "assets/audio/16_word_cube.wav",
+          "checksum": "4f3c4172a4fe308c"
+        },
+        {
+          "text": "bone",
+          "type": "word",
+          "audio": "assets/audio/16_word_bone.wav",
+          "checksum": "c8dacf657fe92b60"
+        },
+        {
+          "text": "make",
+          "type": "word",
+          "audio": "assets/audio/16_word_make.wav",
+          "checksum": "d05aa2a15fb3c40e"
+        },
+        {
+          "text": "take",
+          "type": "word",
+          "audio": "assets/audio/16_word_take.wav",
+          "checksum": "d1905cf90af29a5a"
+        }
+      ]
+    },
+    "17": {
+      "tier": "developing",
+      "phrases": [
+        {
+          "text": "Read it one more time.",
+          "type": "correction",
+          "audio": "assets/audio/17_corr_0a5c01b3aa3dbb88.wav",
+          "checksum": "0a5c01b3aa3dbb88"
+        },
+        {
+          "text": "Find the word that gives you a clue.",
+          "type": "correction",
+          "audio": "assets/audio/17_corr_2c9c5f064f9816bc.wav",
+          "checksum": "2c9c5f064f9816bc"
+        },
+        {
+          "text": "Think about what makes sense.",
+          "type": "correction",
+          "audio": "assets/audio/17_corr_0c6b934b1ca1a289.wav",
+          "checksum": "0c6b934b1ca1a289"
+        },
+        {
+          "text": "Good try. Here is a hint.",
+          "type": "correction",
+          "audio": "assets/audio/17_corr_49de94c78a8e7d78.wav",
+          "checksum": "49de94c78a8e7d78"
+        },
+        {
+          "text": "Put the words in order.",
+          "type": "instruction",
+          "audio": "assets/audio/17_order_prompt.wav",
+          "checksum": "c6d31f539c8a267d"
+        },
+        {
+          "text": "Great answer! You used the text.",
+          "type": "praise",
+          "audio": "assets/audio/17_praise_54e91a205c7e373f.wav",
+          "checksum": "54e91a205c7e373f"
+        },
+        {
+          "text": "Your sentence is clear and complete.",
+          "type": "praise",
+          "audio": "assets/audio/17_praise_65cc2337eab4d5be.wav",
+          "checksum": "65cc2337eab4d5be"
+        },
+        {
+          "text": "I like how you explained your thinking.",
+          "type": "praise",
+          "audio": "assets/audio/17_praise_a4d2e0186a58b2a6.wav",
+          "checksum": "a4d2e0186a58b2a6"
+        },
+        {
+          "text": "You are reading with good expression!",
+          "type": "praise",
+          "audio": "assets/audio/17_praise_f698a6db1620f261.wav",
+          "checksum": "f698a6db1620f261"
+        },
+        {
+          "text": "The goat eats grass.",
+          "type": "sentence",
+          "audio": "assets/audio/17_sent_The_goat_eats_grass.wav",
+          "checksum": "eab9f70ecfc5f32b"
+        },
+        {
+          "text": "I walk to school.",
+          "type": "sentence",
+          "audio": "assets/audio/17_sent_I_walk_to_school.wav",
+          "checksum": "f00ebe556c1d9507"
+        },
+        {
+          "text": "Mama cooks good food.",
+          "type": "sentence",
+          "audio": "assets/audio/17_sent_Mama_cooks_good_food.wav",
+          "checksum": "fbc1b99085fd19b3"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/17_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/17_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/17_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/17_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/17_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "18": {
+      "tier": "developing",
+      "phrases": [
+        {
+          "text": "Read it one more time.",
+          "type": "correction",
+          "audio": "assets/audio/18_corr_0a5c01b3aa3dbb88.wav",
+          "checksum": "0a5c01b3aa3dbb88"
+        },
+        {
+          "text": "Find the word that gives you a clue.",
+          "type": "correction",
+          "audio": "assets/audio/18_corr_2c9c5f064f9816bc.wav",
+          "checksum": "2c9c5f064f9816bc"
+        },
+        {
+          "text": "Think about what makes sense.",
+          "type": "correction",
+          "audio": "assets/audio/18_corr_0c6b934b1ca1a289.wav",
+          "checksum": "0c6b934b1ca1a289"
+        },
+        {
+          "text": "Good try. Here is a hint.",
+          "type": "correction",
+          "audio": "assets/audio/18_corr_49de94c78a8e7d78.wav",
+          "checksum": "49de94c78a8e7d78"
+        },
+        {
+          "text": "Tell me: What happened first? Next? Last?",
+          "type": "instruction",
+          "audio": "assets/audio/18_sequence_prompt.wav",
+          "checksum": "e61aa54853277038"
+        },
+        {
+          "text": "Great answer! You used the text.",
+          "type": "praise",
+          "audio": "assets/audio/18_praise_54e91a205c7e373f.wav",
+          "checksum": "54e91a205c7e373f"
+        },
+        {
+          "text": "Your sentence is clear and complete.",
+          "type": "praise",
+          "audio": "assets/audio/18_praise_65cc2337eab4d5be.wav",
+          "checksum": "65cc2337eab4d5be"
+        },
+        {
+          "text": "I like how you explained your thinking.",
+          "type": "praise",
+          "audio": "assets/audio/18_praise_a4d2e0186a58b2a6.wav",
+          "checksum": "a4d2e0186a58b2a6"
+        },
+        {
+          "text": "You are reading with good expression!",
+          "type": "praise",
+          "audio": "assets/audio/18_praise_f698a6db1620f261.wav",
+          "checksum": "f698a6db1620f261"
+        },
+        {
+          "text": "First, the child wakes up. Next, they eat. Last, they go to school.",
+          "type": "sentence",
+          "audio": "assets/audio/18_sequence_example.wav",
+          "checksum": "d33a8e083417bff6"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/18_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/18_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/18_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/18_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/18_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "19": {
+      "tier": "developing",
+      "phrases": [
+        {
+          "text": "Read it one more time.",
+          "type": "correction",
+          "audio": "assets/audio/19_corr_0a5c01b3aa3dbb88.wav",
+          "checksum": "0a5c01b3aa3dbb88"
+        },
+        {
+          "text": "Find the word that gives you a clue.",
+          "type": "correction",
+          "audio": "assets/audio/19_corr_2c9c5f064f9816bc.wav",
+          "checksum": "2c9c5f064f9816bc"
+        },
+        {
+          "text": "Think about what makes sense.",
+          "type": "correction",
+          "audio": "assets/audio/19_corr_0c6b934b1ca1a289.wav",
+          "checksum": "0c6b934b1ca1a289"
+        },
+        {
+          "text": "Good try. Here is a hint.",
+          "type": "correction",
+          "audio": "assets/audio/19_corr_49de94c78a8e7d78.wav",
+          "checksum": "49de94c78a8e7d78"
+        },
+        {
+          "text": "Who is in the story?",
+          "type": "instruction",
+          "audio": "assets/audio/19_q_Who_is_in_the_story.wav",
+          "checksum": "507f5c0ba5ee8bd1"
+        },
+        {
+          "text": "What did they do?",
+          "type": "instruction",
+          "audio": "assets/audio/19_q_What_did_they_do.wav",
+          "checksum": "bf9590121a324b5a"
+        },
+        {
+          "text": "Where did they go?",
+          "type": "instruction",
+          "audio": "assets/audio/19_q_Where_did_they_go.wav",
+          "checksum": "269614e480e128ab"
+        },
+        {
+          "text": "When did it happen?",
+          "type": "instruction",
+          "audio": "assets/audio/19_q_When_did_it_happen.wav",
+          "checksum": "40befb12738d3c10"
+        },
+        {
+          "text": "Why did they do it?",
+          "type": "instruction",
+          "audio": "assets/audio/19_q_Why_did_they_do_it.wav",
+          "checksum": "e8083eaa9d1f6ca1"
+        },
+        {
+          "text": "Great answer! You used the text.",
+          "type": "praise",
+          "audio": "assets/audio/19_praise_54e91a205c7e373f.wav",
+          "checksum": "54e91a205c7e373f"
+        },
+        {
+          "text": "Your sentence is clear and complete.",
+          "type": "praise",
+          "audio": "assets/audio/19_praise_65cc2337eab4d5be.wav",
+          "checksum": "65cc2337eab4d5be"
+        },
+        {
+          "text": "I like how you explained your thinking.",
+          "type": "praise",
+          "audio": "assets/audio/19_praise_a4d2e0186a58b2a6.wav",
+          "checksum": "a4d2e0186a58b2a6"
+        },
+        {
+          "text": "You are reading with good expression!",
+          "type": "praise",
+          "audio": "assets/audio/19_praise_f698a6db1620f261.wav",
+          "checksum": "f698a6db1620f261"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/19_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/19_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/19_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/19_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/19_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "20": {
+      "tier": "developing",
+      "phrases": [
+        {
+          "text": "Read it one more time.",
+          "type": "correction",
+          "audio": "assets/audio/20_corr_0a5c01b3aa3dbb88.wav",
+          "checksum": "0a5c01b3aa3dbb88"
+        },
+        {
+          "text": "Find the word that gives you a clue.",
+          "type": "correction",
+          "audio": "assets/audio/20_corr_2c9c5f064f9816bc.wav",
+          "checksum": "2c9c5f064f9816bc"
+        },
+        {
+          "text": "Think about what makes sense.",
+          "type": "correction",
+          "audio": "assets/audio/20_corr_0c6b934b1ca1a289.wav",
+          "checksum": "0c6b934b1ca1a289"
+        },
+        {
+          "text": "Good try. Here is a hint.",
+          "type": "correction",
+          "audio": "assets/audio/20_corr_49de94c78a8e7d78.wav",
+          "checksum": "49de94c78a8e7d78"
+        },
+        {
+          "text": "What does ripe mean?",
+          "type": "instruction",
+          "audio": "assets/audio/20_ask_ripe.wav",
+          "checksum": "dbb06e581a0b9843"
+        },
+        {
+          "text": "What does dusty mean?",
+          "type": "instruction",
+          "audio": "assets/audio/20_ask_dusty.wav",
+          "checksum": "a73f5d0dc79fd21a"
+        },
+        {
+          "text": "Great answer! You used the text.",
+          "type": "praise",
+          "audio": "assets/audio/20_praise_54e91a205c7e373f.wav",
+          "checksum": "54e91a205c7e373f"
+        },
+        {
+          "text": "Your sentence is clear and complete.",
+          "type": "praise",
+          "audio": "assets/audio/20_praise_65cc2337eab4d5be.wav",
+          "checksum": "65cc2337eab4d5be"
+        },
+        {
+          "text": "I like how you explained your thinking.",
+          "type": "praise",
+          "audio": "assets/audio/20_praise_a4d2e0186a58b2a6.wav",
+          "checksum": "a4d2e0186a58b2a6"
+        },
+        {
+          "text": "You are reading with good expression!",
+          "type": "praise",
+          "audio": "assets/audio/20_praise_f698a6db1620f261.wav",
+          "checksum": "f698a6db1620f261"
+        },
+        {
+          "text": "The mango was ripe and sweet.",
+          "type": "sentence",
+          "audio": "assets/audio/20_ctx_ripe.wav",
+          "checksum": "52f4854b7d913311"
+        },
+        {
+          "text": "The road was dusty and long.",
+          "type": "sentence",
+          "audio": "assets/audio/20_ctx_dusty.wav",
+          "checksum": "7a2fce5b9c4dfd34"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/20_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/20_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/20_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/20_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/20_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "21": {
+      "tier": "developing",
+      "phrases": [
+        {
+          "text": "Read it one more time.",
+          "type": "correction",
+          "audio": "assets/audio/21_corr_0a5c01b3aa3dbb88.wav",
+          "checksum": "0a5c01b3aa3dbb88"
+        },
+        {
+          "text": "Find the word that gives you a clue.",
+          "type": "correction",
+          "audio": "assets/audio/21_corr_2c9c5f064f9816bc.wav",
+          "checksum": "2c9c5f064f9816bc"
+        },
+        {
+          "text": "Think about what makes sense.",
+          "type": "correction",
+          "audio": "assets/audio/21_corr_0c6b934b1ca1a289.wav",
+          "checksum": "0c6b934b1ca1a289"
+        },
+        {
+          "text": "Good try. Here is a hint.",
+          "type": "correction",
+          "audio": "assets/audio/21_corr_49de94c78a8e7d78.wav",
+          "checksum": "49de94c78a8e7d78"
+        },
+        {
+          "text": "Great answer! You used the text.",
+          "type": "praise",
+          "audio": "assets/audio/21_praise_54e91a205c7e373f.wav",
+          "checksum": "54e91a205c7e373f"
+        },
+        {
+          "text": "Your sentence is clear and complete.",
+          "type": "praise",
+          "audio": "assets/audio/21_praise_65cc2337eab4d5be.wav",
+          "checksum": "65cc2337eab4d5be"
+        },
+        {
+          "text": "I like how you explained your thinking.",
+          "type": "praise",
+          "audio": "assets/audio/21_praise_a4d2e0186a58b2a6.wav",
+          "checksum": "a4d2e0186a58b2a6"
+        },
+        {
+          "text": "You are reading with good expression!",
+          "type": "praise",
+          "audio": "assets/audio/21_praise_f698a6db1620f261.wav",
+          "checksum": "f698a6db1620f261"
+        },
+        {
+          "text": "Mama wakes up early. She makes chai. The children wake up. They eat and go to school. The sun is rising. It is a good day.",
+          "type": "sentence",
+          "audio": "assets/audio/21_passage_493569.wav",
+          "checksum": "f35dbda0a17dbc21"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/21_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/21_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/21_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/21_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/21_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "22": {
+      "tier": "developing",
+      "phrases": [
+        {
+          "text": "Read it one more time.",
+          "type": "correction",
+          "audio": "assets/audio/22_corr_0a5c01b3aa3dbb88.wav",
+          "checksum": "0a5c01b3aa3dbb88"
+        },
+        {
+          "text": "Find the word that gives you a clue.",
+          "type": "correction",
+          "audio": "assets/audio/22_corr_2c9c5f064f9816bc.wav",
+          "checksum": "2c9c5f064f9816bc"
+        },
+        {
+          "text": "Think about what makes sense.",
+          "type": "correction",
+          "audio": "assets/audio/22_corr_0c6b934b1ca1a289.wav",
+          "checksum": "0c6b934b1ca1a289"
+        },
+        {
+          "text": "Good try. Here is a hint.",
+          "type": "correction",
+          "audio": "assets/audio/22_corr_49de94c78a8e7d78.wav",
+          "checksum": "49de94c78a8e7d78"
+        },
+        {
+          "text": "How are a goat and a cow the same? How are they different?",
+          "type": "instruction",
+          "audio": "assets/audio/22_compare_prompt.wav",
+          "checksum": "00fca8a9b40c76d0"
+        },
+        {
+          "text": "Great answer! You used the text.",
+          "type": "praise",
+          "audio": "assets/audio/22_praise_54e91a205c7e373f.wav",
+          "checksum": "54e91a205c7e373f"
+        },
+        {
+          "text": "Your sentence is clear and complete.",
+          "type": "praise",
+          "audio": "assets/audio/22_praise_65cc2337eab4d5be.wav",
+          "checksum": "65cc2337eab4d5be"
+        },
+        {
+          "text": "I like how you explained your thinking.",
+          "type": "praise",
+          "audio": "assets/audio/22_praise_a4d2e0186a58b2a6.wav",
+          "checksum": "a4d2e0186a58b2a6"
+        },
+        {
+          "text": "You are reading with good expression!",
+          "type": "praise",
+          "audio": "assets/audio/22_praise_f698a6db1620f261.wav",
+          "checksum": "f698a6db1620f261"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/22_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/22_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/22_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/22_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/22_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "23": {
+      "tier": "expanding",
+      "phrases": [
+        {
+          "text": "What do you already know about this?",
+          "type": "correction",
+          "audio": "assets/audio/23_corr_f8dd9ba5346a6c06.wav",
+          "checksum": "f8dd9ba5346a6c06"
+        },
+        {
+          "text": "Find the evidence in the text.",
+          "type": "correction",
+          "audio": "assets/audio/23_corr_c46af35c487eec10.wav",
+          "checksum": "c46af35c487eec10"
+        },
+        {
+          "text": "Reread the sentence carefully.",
+          "type": "correction",
+          "audio": "assets/audio/23_corr_e4c54867023fc82e.wav",
+          "checksum": "e4c54867023fc82e"
+        },
+        {
+          "text": "Explain your thinking.",
+          "type": "correction",
+          "audio": "assets/audio/23_corr_d632c9d950e93229.wav",
+          "checksum": "d632c9d950e93229"
+        },
+        {
+          "text": "Break it into parts: bu-tt-er-fl-y",
+          "type": "instruction",
+          "audio": "assets/audio/23_break_butterfly.wav",
+          "checksum": "bb2c6b2bbb5753d7"
+        },
+        {
+          "text": "Break it into parts: el-ep-ha-nt",
+          "type": "instruction",
+          "audio": "assets/audio/23_break_elephant.wav",
+          "checksum": "248e65274c719ee1"
+        },
+        {
+          "text": "Break it into parts: wa-te-rf-al-l",
+          "type": "instruction",
+          "audio": "assets/audio/23_break_waterfall.wav",
+          "checksum": "65e7f9e269d1c9a4"
+        },
+        {
+          "text": "Break it into parts: ye-st-er-da-y",
+          "type": "instruction",
+          "audio": "assets/audio/23_break_yesterday.wav",
+          "checksum": "53596b4119b76d42"
+        },
+        {
+          "text": "Break it into parts: to-mo-rr-ow",
+          "type": "instruction",
+          "audio": "assets/audio/23_break_tomorrow.wav",
+          "checksum": "83f4e3ea91257107"
+        },
+        {
+          "text": "Outstanding analysis!",
+          "type": "praise",
+          "audio": "assets/audio/23_praise_e1a4d56163eb05fd.wav",
+          "checksum": "e1a4d56163eb05fd"
+        },
+        {
+          "text": "You found the evidence. Well done.",
+          "type": "praise",
+          "audio": "assets/audio/23_praise_1c5039b30b2b22b8.wav",
+          "checksum": "1c5039b30b2b22b8"
+        },
+        {
+          "text": "Your paragraph has a strong topic sentence.",
+          "type": "praise",
+          "audio": "assets/audio/23_praise_d0a8f5de4a82626d.wav",
+          "checksum": "d0a8f5de4a82626d"
+        },
+        {
+          "text": "You are ready to teach a friend!",
+          "type": "praise",
+          "audio": "assets/audio/23_praise_14b411ea3a572080.wav",
+          "checksum": "14b411ea3a572080"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/23_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/23_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/23_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/23_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/23_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        },
+        {
+          "text": "butterfly",
+          "type": "word",
+          "audio": "assets/audio/23_word_butterfly.wav",
+          "checksum": "fcfd075cbe367c15"
+        },
+        {
+          "text": "elephant",
+          "type": "word",
+          "audio": "assets/audio/23_word_elephant.wav",
+          "checksum": "cd08c4c4316df20d"
+        },
+        {
+          "text": "waterfall",
+          "type": "word",
+          "audio": "assets/audio/23_word_waterfall.wav",
+          "checksum": "3cb562c897155ca6"
+        },
+        {
+          "text": "yesterday",
+          "type": "word",
+          "audio": "assets/audio/23_word_yesterday.wav",
+          "checksum": "9523d9fbe79bcf3e"
+        },
+        {
+          "text": "tomorrow",
+          "type": "word",
+          "audio": "assets/audio/23_word_tomorrow.wav",
+          "checksum": "bafd151a86f9a573"
+        }
+      ]
+    },
+    "24": {
+      "tier": "expanding",
+      "phrases": [
+        {
+          "text": "What do you already know about this?",
+          "type": "correction",
+          "audio": "assets/audio/24_corr_f8dd9ba5346a6c06.wav",
+          "checksum": "f8dd9ba5346a6c06"
+        },
+        {
+          "text": "Find the evidence in the text.",
+          "type": "correction",
+          "audio": "assets/audio/24_corr_c46af35c487eec10.wav",
+          "checksum": "c46af35c487eec10"
+        },
+        {
+          "text": "Reread the sentence carefully.",
+          "type": "correction",
+          "audio": "assets/audio/24_corr_e4c54867023fc82e.wav",
+          "checksum": "e4c54867023fc82e"
+        },
+        {
+          "text": "Explain your thinking.",
+          "type": "correction",
+          "audio": "assets/audio/24_corr_d632c9d950e93229.wav",
+          "checksum": "d632c9d950e93229"
+        },
+        {
+          "text": "What is this paragraph mostly about?",
+          "type": "instruction",
+          "audio": "assets/audio/24_mainidea_prompt.wav",
+          "checksum": "472cd78e7baea209"
+        },
+        {
+          "text": "Outstanding analysis!",
+          "type": "praise",
+          "audio": "assets/audio/24_praise_e1a4d56163eb05fd.wav",
+          "checksum": "e1a4d56163eb05fd"
+        },
+        {
+          "text": "You found the evidence. Well done.",
+          "type": "praise",
+          "audio": "assets/audio/24_praise_1c5039b30b2b22b8.wav",
+          "checksum": "1c5039b30b2b22b8"
+        },
+        {
+          "text": "Your paragraph has a strong topic sentence.",
+          "type": "praise",
+          "audio": "assets/audio/24_praise_d0a8f5de4a82626d.wav",
+          "checksum": "d0a8f5de4a82626d"
+        },
+        {
+          "text": "You are ready to teach a friend!",
+          "type": "praise",
+          "audio": "assets/audio/24_praise_14b411ea3a572080.wav",
+          "checksum": "14b411ea3a572080"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/24_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/24_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/24_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/24_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/24_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "25": {
+      "tier": "expanding",
+      "phrases": [
+        {
+          "text": "What do you already know about this?",
+          "type": "correction",
+          "audio": "assets/audio/25_corr_f8dd9ba5346a6c06.wav",
+          "checksum": "f8dd9ba5346a6c06"
+        },
+        {
+          "text": "Find the evidence in the text.",
+          "type": "correction",
+          "audio": "assets/audio/25_corr_c46af35c487eec10.wav",
+          "checksum": "c46af35c487eec10"
+        },
+        {
+          "text": "Reread the sentence carefully.",
+          "type": "correction",
+          "audio": "assets/audio/25_corr_e4c54867023fc82e.wav",
+          "checksum": "e4c54867023fc82e"
+        },
+        {
+          "text": "Explain your thinking.",
+          "type": "correction",
+          "audio": "assets/audio/25_corr_d632c9d950e93229.wav",
+          "checksum": "d632c9d950e93229"
+        },
+        {
+          "text": "What do you think? Use clues from the story.",
+          "type": "instruction",
+          "audio": "assets/audio/25_infer_prompt.wav",
+          "checksum": "6749feb0e130f36b"
+        },
+        {
+          "text": "Outstanding analysis!",
+          "type": "praise",
+          "audio": "assets/audio/25_praise_e1a4d56163eb05fd.wav",
+          "checksum": "e1a4d56163eb05fd"
+        },
+        {
+          "text": "You found the evidence. Well done.",
+          "type": "praise",
+          "audio": "assets/audio/25_praise_1c5039b30b2b22b8.wav",
+          "checksum": "1c5039b30b2b22b8"
+        },
+        {
+          "text": "Your paragraph has a strong topic sentence.",
+          "type": "praise",
+          "audio": "assets/audio/25_praise_d0a8f5de4a82626d.wav",
+          "checksum": "d0a8f5de4a82626d"
+        },
+        {
+          "text": "You are ready to teach a friend!",
+          "type": "praise",
+          "audio": "assets/audio/25_praise_14b411ea3a572080.wav",
+          "checksum": "14b411ea3a572080"
+        },
+        {
+          "text": "The sky is dark. The wind is strong. What will happen next?",
+          "type": "sentence",
+          "audio": "assets/audio/25_infer_example.wav",
+          "checksum": "300c462eabd0e88a"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/25_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/25_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/25_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/25_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/25_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "26": {
+      "tier": "expanding",
+      "phrases": [
+        {
+          "text": "What do you already know about this?",
+          "type": "correction",
+          "audio": "assets/audio/26_corr_f8dd9ba5346a6c06.wav",
+          "checksum": "f8dd9ba5346a6c06"
+        },
+        {
+          "text": "Find the evidence in the text.",
+          "type": "correction",
+          "audio": "assets/audio/26_corr_c46af35c487eec10.wav",
+          "checksum": "c46af35c487eec10"
+        },
+        {
+          "text": "Reread the sentence carefully.",
+          "type": "correction",
+          "audio": "assets/audio/26_corr_e4c54867023fc82e.wav",
+          "checksum": "e4c54867023fc82e"
+        },
+        {
+          "text": "Explain your thinking.",
+          "type": "correction",
+          "audio": "assets/audio/26_corr_d632c9d950e93229.wav",
+          "checksum": "d632c9d950e93229"
+        },
+        {
+          "text": "Why did the character feel sad? What happened?",
+          "type": "instruction",
+          "audio": "assets/audio/26_motive_prompt.wav",
+          "checksum": "b6f90ad96da12c6a"
+        },
+        {
+          "text": "Outstanding analysis!",
+          "type": "praise",
+          "audio": "assets/audio/26_praise_e1a4d56163eb05fd.wav",
+          "checksum": "e1a4d56163eb05fd"
+        },
+        {
+          "text": "You found the evidence. Well done.",
+          "type": "praise",
+          "audio": "assets/audio/26_praise_1c5039b30b2b22b8.wav",
+          "checksum": "1c5039b30b2b22b8"
+        },
+        {
+          "text": "Your paragraph has a strong topic sentence.",
+          "type": "praise",
+          "audio": "assets/audio/26_praise_d0a8f5de4a82626d.wav",
+          "checksum": "d0a8f5de4a82626d"
+        },
+        {
+          "text": "You are ready to teach a friend!",
+          "type": "praise",
+          "audio": "assets/audio/26_praise_14b411ea3a572080.wav",
+          "checksum": "14b411ea3a572080"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/26_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/26_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/26_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/26_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/26_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "27": {
+      "tier": "expanding",
+      "phrases": [
+        {
+          "text": "What do you already know about this?",
+          "type": "correction",
+          "audio": "assets/audio/27_corr_f8dd9ba5346a6c06.wav",
+          "checksum": "f8dd9ba5346a6c06"
+        },
+        {
+          "text": "Find the evidence in the text.",
+          "type": "correction",
+          "audio": "assets/audio/27_corr_c46af35c487eec10.wav",
+          "checksum": "c46af35c487eec10"
+        },
+        {
+          "text": "Reread the sentence carefully.",
+          "type": "correction",
+          "audio": "assets/audio/27_corr_e4c54867023fc82e.wav",
+          "checksum": "e4c54867023fc82e"
+        },
+        {
+          "text": "Explain your thinking.",
+          "type": "correction",
+          "audio": "assets/audio/27_corr_d632c9d950e93229.wav",
+          "checksum": "d632c9d950e93229"
+        },
+        {
+          "text": "Write a paragraph. Start with a topic sentence. Add two detail sentences. End with a closing sentence.",
+          "type": "instruction",
+          "audio": "assets/audio/27_paragraph_prompt.wav",
+          "checksum": "82c2c1b9f9ded6a9"
+        },
+        {
+          "text": "Outstanding analysis!",
+          "type": "praise",
+          "audio": "assets/audio/27_praise_e1a4d56163eb05fd.wav",
+          "checksum": "e1a4d56163eb05fd"
+        },
+        {
+          "text": "You found the evidence. Well done.",
+          "type": "praise",
+          "audio": "assets/audio/27_praise_1c5039b30b2b22b8.wav",
+          "checksum": "1c5039b30b2b22b8"
+        },
+        {
+          "text": "Your paragraph has a strong topic sentence.",
+          "type": "praise",
+          "audio": "assets/audio/27_praise_d0a8f5de4a82626d.wav",
+          "checksum": "d0a8f5de4a82626d"
+        },
+        {
+          "text": "You are ready to teach a friend!",
+          "type": "praise",
+          "audio": "assets/audio/27_praise_14b411ea3a572080.wav",
+          "checksum": "14b411ea3a572080"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/27_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/27_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/27_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/27_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/27_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "28": {
+      "tier": "expanding",
+      "phrases": [
+        {
+          "text": "What do you already know about this?",
+          "type": "correction",
+          "audio": "assets/audio/28_corr_f8dd9ba5346a6c06.wav",
+          "checksum": "f8dd9ba5346a6c06"
+        },
+        {
+          "text": "Find the evidence in the text.",
+          "type": "correction",
+          "audio": "assets/audio/28_corr_c46af35c487eec10.wav",
+          "checksum": "c46af35c487eec10"
+        },
+        {
+          "text": "Reread the sentence carefully.",
+          "type": "correction",
+          "audio": "assets/audio/28_corr_e4c54867023fc82e.wav",
+          "checksum": "e4c54867023fc82e"
+        },
+        {
+          "text": "Explain your thinking.",
+          "type": "correction",
+          "audio": "assets/audio/28_corr_d632c9d950e93229.wav",
+          "checksum": "d632c9d950e93229"
+        },
+        {
+          "text": "Look at the heading. What will this part tell us?",
+          "type": "instruction",
+          "audio": "assets/audio/28_heading_prompt.wav",
+          "checksum": "a7c754ccc83e0f7e"
+        },
+        {
+          "text": "Read the caption. What does it explain?",
+          "type": "instruction",
+          "audio": "assets/audio/28_caption_prompt.wav",
+          "checksum": "f337c19cc8f3956a"
+        },
+        {
+          "text": "Outstanding analysis!",
+          "type": "praise",
+          "audio": "assets/audio/28_praise_e1a4d56163eb05fd.wav",
+          "checksum": "e1a4d56163eb05fd"
+        },
+        {
+          "text": "You found the evidence. Well done.",
+          "type": "praise",
+          "audio": "assets/audio/28_praise_1c5039b30b2b22b8.wav",
+          "checksum": "1c5039b30b2b22b8"
+        },
+        {
+          "text": "Your paragraph has a strong topic sentence.",
+          "type": "praise",
+          "audio": "assets/audio/28_praise_d0a8f5de4a82626d.wav",
+          "checksum": "d0a8f5de4a82626d"
+        },
+        {
+          "text": "You are ready to teach a friend!",
+          "type": "praise",
+          "audio": "assets/audio/28_praise_14b411ea3a572080.wav",
+          "checksum": "14b411ea3a572080"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/28_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/28_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/28_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/28_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/28_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "29": {
+      "tier": "expanding",
+      "phrases": [
+        {
+          "text": "What do you already know about this?",
+          "type": "correction",
+          "audio": "assets/audio/29_corr_f8dd9ba5346a6c06.wav",
+          "checksum": "f8dd9ba5346a6c06"
+        },
+        {
+          "text": "Find the evidence in the text.",
+          "type": "correction",
+          "audio": "assets/audio/29_corr_c46af35c487eec10.wav",
+          "checksum": "c46af35c487eec10"
+        },
+        {
+          "text": "Reread the sentence carefully.",
+          "type": "correction",
+          "audio": "assets/audio/29_corr_e4c54867023fc82e.wav",
+          "checksum": "e4c54867023fc82e"
+        },
+        {
+          "text": "Explain your thinking.",
+          "type": "correction",
+          "audio": "assets/audio/29_corr_d632c9d950e93229.wav",
+          "checksum": "d632c9d950e93229"
+        },
+        {
+          "text": "It rained hard. The road became muddy. What caused the mud?",
+          "type": "instruction",
+          "audio": "assets/audio/29_cause_prompt.wav",
+          "checksum": "f1c1eb92b3681eda"
+        },
+        {
+          "text": "Outstanding analysis!",
+          "type": "praise",
+          "audio": "assets/audio/29_praise_e1a4d56163eb05fd.wav",
+          "checksum": "e1a4d56163eb05fd"
+        },
+        {
+          "text": "You found the evidence. Well done.",
+          "type": "praise",
+          "audio": "assets/audio/29_praise_1c5039b30b2b22b8.wav",
+          "checksum": "1c5039b30b2b22b8"
+        },
+        {
+          "text": "Your paragraph has a strong topic sentence.",
+          "type": "praise",
+          "audio": "assets/audio/29_praise_d0a8f5de4a82626d.wav",
+          "checksum": "d0a8f5de4a82626d"
+        },
+        {
+          "text": "You are ready to teach a friend!",
+          "type": "praise",
+          "audio": "assets/audio/29_praise_14b411ea3a572080.wav",
+          "checksum": "14b411ea3a572080"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/29_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/29_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/29_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/29_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/29_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    },
+    "30": {
+      "tier": "expanding",
+      "phrases": [
+        {
+          "text": "What do you already know about this?",
+          "type": "correction",
+          "audio": "assets/audio/30_corr_f8dd9ba5346a6c06.wav",
+          "checksum": "f8dd9ba5346a6c06"
+        },
+        {
+          "text": "Find the evidence in the text.",
+          "type": "correction",
+          "audio": "assets/audio/30_corr_c46af35c487eec10.wav",
+          "checksum": "c46af35c487eec10"
+        },
+        {
+          "text": "Reread the sentence carefully.",
+          "type": "correction",
+          "audio": "assets/audio/30_corr_e4c54867023fc82e.wav",
+          "checksum": "e4c54867023fc82e"
+        },
+        {
+          "text": "Explain your thinking.",
+          "type": "correction",
+          "audio": "assets/audio/30_corr_d632c9d950e93229.wav",
+          "checksum": "d632c9d950e93229"
+        },
+        {
+          "text": "Outstanding analysis!",
+          "type": "praise",
+          "audio": "assets/audio/30_praise_e1a4d56163eb05fd.wav",
+          "checksum": "e1a4d56163eb05fd"
+        },
+        {
+          "text": "You found the evidence. Well done.",
+          "type": "praise",
+          "audio": "assets/audio/30_praise_1c5039b30b2b22b8.wav",
+          "checksum": "1c5039b30b2b22b8"
+        },
+        {
+          "text": "Your paragraph has a strong topic sentence.",
+          "type": "praise",
+          "audio": "assets/audio/30_praise_d0a8f5de4a82626d.wav",
+          "checksum": "d0a8f5de4a82626d"
+        },
+        {
+          "text": "You are ready to teach a friend!",
+          "type": "praise",
+          "audio": "assets/audio/30_praise_14b411ea3a572080.wav",
+          "checksum": "14b411ea3a572080"
+        },
+        {
+          "text": "Every morning, Mama wakes up before the sun. She lights the jiko and makes chai. The smell fills the house. The children hear the sounds and wake up too. They wash their faces and sit at the table. Mama serves ugali and sukuma wiki. After breakfast, the children put on their shoes. They walk down the dusty road to school. Along the way, they see goats grazing and birds singing. At school, they greet their teacher and open their books. It is time to learn.",
+          "type": "sentence",
+          "audio": "assets/audio/30_passage_9648e3.wav",
+          "checksum": "ee8c33524046901c"
+        },
+        {
+          "text": "Let's try the next one.",
+          "type": "transition",
+          "audio": "assets/audio/30_trans_2f1d983e5869d932.wav",
+          "checksum": "2f1d983e5869d932"
+        },
+        {
+          "text": "Are you ready?",
+          "type": "transition",
+          "audio": "assets/audio/30_trans_ec5d2ded6e26b418.wav",
+          "checksum": "ec5d2ded6e26b418"
+        },
+        {
+          "text": "Now it is your turn.",
+          "type": "transition",
+          "audio": "assets/audio/30_trans_94f391572c24b2e1.wav",
+          "checksum": "94f391572c24b2e1"
+        },
+        {
+          "text": "Let's do it together.",
+          "type": "transition",
+          "audio": "assets/audio/30_trans_ff954d513baee2f7.wav",
+          "checksum": "ff954d513baee2f7"
+        },
+        {
+          "text": "Take your time.",
+          "type": "transition",
+          "audio": "assets/audio/30_trans_71659e9e5d2bebb4.wav",
+          "checksum": "71659e9e5d2bebb4"
+        }
+      ]
+    }
+  }
+}

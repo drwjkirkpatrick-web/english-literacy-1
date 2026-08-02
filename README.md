@@ -98,7 +98,156 @@ python3 tests/test_prompts.py --summary
 
 # View a specific prompt
 python3 tests/test_prompts.py --prompt 7
+
+# Run improvement tests (error detector, state machine, tracker, etc.)
+python3 tests/test_improvements.py
 ```
+
+## Quick Start
+
+### 1. Set up the phrase database
+
+```bash
+python3 scripts/build_phrase_db.py
+```
+
+This creates `assets/phrases.db` with **583 precached phrases**:
+- 26 letter sounds (a-z)
+- 68 words and sentences
+- 128 praise phrases (tiered)
+- 120 correction phrases (tiered)
+- 68 instructions
+- 150 transitions
+- Plus a `manifest.json` for offline packaging
+
+### 2. Run the interactive tutor (text-only mode)
+
+```bash
+python3 scripts/tutor_cli.py --student Wanjiku_Muthoni --module 1 --no-tts
+```
+
+The CLI walks through MODELING → GUIDED_PRACTICE → INDEPENDENT → CHECKING with live error detection.
+
+### 3. Track progress
+
+```bash
+# Initialize the database
+python3 tracker/progress_tracker.py init
+
+# Add a student
+python3 tracker/progress_tracker.py add-student "Wanjiku Muthoni" --age 6 --grade "Grade 1"
+
+# Record attempts from a session
+python3 tracker/progress_tracker.py record Wanjiku_Muthoni 1 "cat" "bat" 0 --error-pattern substitution --scaffold-state GUIDED_PRACTICE
+
+# End session and calculate CBE rubric
+python3 tracker/progress_tracker.py end-session Wanjiku_Muthoni 1
+
+# View report
+python3 tracker/progress_tracker.py report Wanjiku_Muthoni
+```
+
+### 4. Generate teacher dashboard
+
+```bash
+# Single student report
+python3 scripts/teacher_dashboard.py --student Wanjiku_Muthoni --output wanjiku_report.html
+
+# Class-wide report
+python3 scripts/teacher_dashboard.py --class --output class_report.html
+```
+
+### 5. Load prompts for Ollama
+
+```bash
+# Extract system prompt from a module
+python3 scripts/prompt_loader.py --module 1 --output system.txt
+
+# With runtime state injection
+python3 scripts/prompt_loader.py --module 1 --inject-state GUIDED_PRACTICE --inject-student Wanjiku
+```
+
+## TTS (Text-to-Speech)
+
+### Option A: Piper (offline, preferred)
+
+```bash
+# Download a Piper model (e.g., en_US-lessac)
+wget https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/lessac/medium/en_US-lessac-medium.onnx
+wget https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/lessac/medium/en_US-lessac-medium.onnx.json
+
+# Set environment variables
+export PIPER_MODEL=/path/to/en_US-lessac-medium.onnx
+export PIPER_EXE=piper
+
+# Generate all audio
+python3 scripts/tts_engine.py --batch-from-db
+```
+
+### Option B: espeak-ng (lightweight fallback)
+
+```bash
+sudo apt-get install espeak-ng
+python3 scripts/tts_engine.py --speak "Hello child" --output hello.wav
+```
+
+### Option C: No TTS (text-only)
+
+The interactive tutor and all scripts work in `--no-tts` mode. The tutor prints everything to screen.
+
+## Offline Packaging
+
+Package all assets for a zero-internet deployment:
+
+```bash
+# Build DB, generate audio, verify, create zip
+python3 scripts/package_offline.py --all
+
+# Verify existing package
+python3 scripts/package_offline.py --verify
+```
+
+Output: `assets/offline_package/english-literacy-offline-v1.zip`
+
+## Architecture
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                     INTERACTIVE TUTOR                        │
+│                  (scripts/tutor_cli.py)                      │
+│  ┌─────────────┐  ┌──────────────┐  ┌─────────────────────┐ │
+│  │   Prompt    │  │   Scaffold   │  │   Error Detector    │ │
+│  │   Loader    │  │  State Mach  │  │   (7 patterns)      │ │
+│  └─────────────┘  └──────────────┘  └─────────────────────┘ │
+│         │                  │                   │              │
+│         ▼                  ▼                   ▼              │
+│  ┌─────────────┐  ┌──────────────┐  ┌─────────────────────┐ │
+│  │   TTS       │  │  Progress    │  │   Phrase DB         │ │
+│  │  Engine     │  │  Tracker     │  │   (583 phrases)     │ │
+│  │ Piper/      │  │  (CBE rubric)│  │   SQLite            │ │
+│  │ espeak      │  │              │  │                     │ │
+│  └─────────────┘  └──────────────┘  └─────────────────────┘ │
+└─────────────────────────────────────────────────────────────┘
+```
+
+## Design Principles
+
+- **Low-resource first** — Works offline on a single device (Raspberry Pi, Jetson, laptop)
+- **Testable** — Every prompt has 5 explicit test cases; every subsystem has unit tests
+- **Incremental** — No skill assumed; I-do / We-do / You-do scaffolding from zero
+- **Culturally grounded** — Kenyan/East African context, Swahili anchors, local scenes
+- **CBE aligned** — Strand mapping, BE/AE/ME/EE rubric, competency-based progression
+- **Child-safe** — No shame, warm corrections, movement breaks, fatigue detection
+- **Precached phonics** — 583 audio phrases guarantee consistent letter/word pronunciation
+
+## Test Suite
+
+| Test File | Tests | Coverage |
+|-----------|-------|----------|
+| `test_prompts.py` | 30 | Prompt structure, fenced blocks, CBE refs, test tables |
+| `test_improvements.py` | 26 | Error detector, state machine, tracker, prompt loader, integration |
+
+Run all: `python3 tests/test_prompts.py --validate --non-interactive && python3 tests/test_improvements.py`
 
 ## Generating Prompts
 
